@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SaigonPlan · What to do in Saigon this weekend</title>
+<meta name="description" content="Que faire ce week-end à Saigon ? Sorties, événements, street food, rooftops et activités en famille à Hô Chi Minh-Ville, en français, anglais et vietnamien.">
+<meta property="og:title" content="SaigonPlan · What to do in Saigon this weekend">
+<meta property="og:site_name" content="SaigonPlan">
+<meta property="og:description" content="Les sorties et événements de la semaine à Hô Chi Minh-Ville, mis à jour chaque lundi et jeudi. FR · EN · VI.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B8A6F'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: Bento city guide; white page, a 4-column tile grid up top (feature, free pick, count, who-with, category shortcuts), then this month's events, all outings with filters, the yearly agenda. */
+:root{
+  --bg:#FFFFFF; --surface:#F3F6F3; --ink:#13221E; --muted:#55665F; --line:#E1E7E3;
+  --accent:#0B8A6F; --accent-soft:#DCEFE8; --on-accent:#FFFFFF;
+  --sun:#FFC83D; --sun-ink:#2A1F00; --rose:#FFE1E6; --rose-ink:#6E2033; --sky:#DDEBFF; --sky-ink:#1F3A66;
+  --feature:#13221E; --feature-fg:#F3F6F3; --feature-muted:#A9C2B9;
+  --sign:#1E4FA6; --sign-fg:#FFFFFF;
+  --body:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D1513; --surface:#16211E; --ink:#E8F0EC; --muted:#9DB0AA; --line:#26332F;
+  --accent:#3FC3A0; --accent-soft:#143029; --on-accent:#06201A;
+  --sun:#E0A92A; --sun-ink:#1C1400; --rose:#3A2229; --rose-ink:#FFD3DC; --sky:#1C2A40; --sky-ink:#D6E6FF;
+  --feature:#0F3B31; --feature-fg:#EAF5F0; --feature-muted:#9CC7B8;
+  --sign:#3567C4; --sign-fg:#FFFFFF; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1513; --surface:#16211E; --ink:#E8F0EC; --muted:#9DB0AA; --line:#26332F;
+  --accent:#3FC3A0; --accent-soft:#143029; --on-accent:#06201A;
+  --sun:#E0A92A; --sun-ink:#1C1400; --rose:#3A2229; --rose-ink:#FFD3DC; --sky:#1C2A40; --sky-ink:#D6E6FF;
+  --feature:#0F3B31; --feature-fg:#EAF5F0; --feature-muted:#9CC7B8;
+  --sign:#3567C4; --sign-fg:#FFFFFF; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.1}
+a{color:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Header */
+header.top{padding-block:18px}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem}
+.brand .dot{width:34px;height:34px;border-radius:10px;background:var(--accent);display:grid;place-items:center;color:var(--on-accent);font-size:.8rem;font-family:var(--mono);font-weight:700}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--surface)}
+.lang button{border:0;background:transparent;padding:7px 13px;border-radius:9px;font-weight:700;font-size:.82rem;letter-spacing:.04em}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* Hero + bento */
+.hero{padding-block:24px 8px}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.4rem);font-weight:800;letter-spacing:-.03em;max-width:18ch}
+.hero h1 mark{background:none;color:var(--accent)}
+.hero p.lead{color:var(--muted);font-size:1.06rem;max-width:62ch;margin:12px 0 0}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(170px,auto);gap:14px;padding-block:24px 8px}
+.tile{border-radius:24px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0;background:var(--surface);color:var(--ink);text-decoration:none;border:0;text-align:left}
+.tile .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.02em}
+.tile b.big{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.tile small{font-size:.86rem}
+.t-feature{grid-column:span 2;grid-row:span 2;background:var(--feature);color:var(--feature-fg);padding:28px}
+.t-feature .badge{align-self:flex-start;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:700}
+.t-feature h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;letter-spacing:-.02em}
+.t-feature .meta-line{color:var(--feature-muted);font-size:.92rem}
+.t-feature p{margin:0;color:var(--feature-muted);max-width:52ch}
+.t-feature a{color:var(--feature-fg);font-weight:700;font-size:.9rem}
+.t-free{background:var(--sun);color:var(--sun-ink)}
+.t-count{background:var(--surface)}
+.t-count small{color:var(--muted)}
+.t-who{grid-column:span 2;background:var(--accent-soft)}
+.t-who .eyebrow{color:var(--accent)}
+.who-btns{display:flex;gap:10px;flex-wrap:wrap}
+.who-btns button{flex:1 1 110px;border:0;border-radius:16px;padding:15px 16px;font-weight:700;background:var(--bg);color:var(--ink)}
+.who-btns button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+button.t-cat{cursor:pointer}
+button.t-cat:nth-child(6n+1){background:var(--rose);color:var(--rose-ink)}
+button.t-cat:nth-child(6n+2){background:var(--sky);color:var(--sky-ink)}
+button.t-cat:nth-child(6n+3){background:var(--surface)}
+button.t-cat:nth-child(6n+4){background:var(--accent-soft)}
+.t-cat b{font-size:1.15rem;font-weight:800}
+.t-cat small{opacity:.8}
+
+/* This month (live events) */
+.month-now{padding-block:28px 4px}
+.mn-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.mn-head h2, .sec-title{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em}
+.updated{font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+.events{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.ev{display:grid;grid-template-columns:62px 1fr;gap:14px;background:var(--surface);border-radius:20px;padding:16px;min-width:0}
+.ev .day{background:var(--bg);border-radius:14px;text-align:center;padding:8px 4px;font-family:var(--mono);line-height:1.15;align-self:start}
+.ev .day b{display:block;font-size:1.35rem;font-family:var(--body);font-weight:800}
+.ev .day span{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+.ev h3{font-size:1.02rem;font-weight:700}
+.ev p{margin:4px 0 6px;color:var(--muted);font-size:.88rem}
+.ev .where{font-size:.8rem;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.ev .where a{font-size:.78rem;font-weight:600}
+.ev-empty{color:var(--muted);background:var(--surface);border-radius:20px;padding:18px}
+
+/* Filters */
+.all-head{padding-block:36px 0}
+.filters{position:sticky;top:env(safe-area-inset-top, 0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px;margin-top:10px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--bg)}
+.filters .wrap{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row .lbl{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);min-width:76px}
+.chip{border:0;background:var(--surface);border-radius:12px;padding:7px 13px;font-size:.86rem;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.search{flex:1 1 220px;min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;font:inherit;color:var(--ink)}
+.count{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-left:auto}
+
+/* Cards */
+main{padding-block:20px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--surface);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.cat{font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.sign{flex:none;background:var(--sign);color:var(--sign-fg);font-family:var(--mono);font-weight:700;font-size:.74rem;padding:4px 8px;border-radius:5px;box-shadow:inset 0 0 0 1.5px var(--sign), inset 0 0 0 3px var(--sign-fg);white-space:nowrap}
+.card h3{font-size:1.16rem;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.tip{background:var(--bg);border-radius:12px;padding:9px 11px;font-size:.85rem;color:var(--ink)}
+.tip b{font-weight:700}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.pill{font-size:.75rem;border-radius:999px;padding:3px 10px;background:var(--bg);font-weight:600}
+.pill.budget{font-family:var(--mono);font-weight:700;background:var(--sun);color:var(--sun-ink)}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--surface);border-radius:22px}
+
+/* Agenda */
+section.agenda{padding-block:44px}
+section.agenda h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.02em}
+section.agenda .sub{color:var(--muted);margin:8px 0 22px;max-width:65ch}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.month{background:var(--surface);border-radius:20px;padding:16px 18px}
+.month h3{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.month ul{margin:8px 0 0;padding-left:18px;font-size:.9rem}
+.month li{margin-bottom:4px}
+
+footer{border-top:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:.84rem}
+footer .wrap{display:grid;gap:8px}
+
+@media (max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.bento{grid-template-columns:1fr}.t-feature,.t-who{grid-column:auto}.t-feature{grid-row:auto}.row .lbl{min-width:0;width:100%}}
+@media (prefers-reduced-motion:no-preference){.card,.tile{transition:transform .15s ease}.card:hover,button.t-cat:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot">SP</span><span data-i18n="brand"></span></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-fr" type="button" data-lang="fr">FR</button>
+      <button id="btn-en" type="button" data-lang="en">EN</button>
+      <button id="btn-vi" type="button" data-lang="vi">VI</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 data-i18n-html="heroTitle"></h1>
+    <p class="lead" data-i18n="heroLead"></p>
+    <div class="bento">
+      <article class="tile t-feature" id="t-feature">
+        <span class="badge" data-i18n="featured"></span>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <span class="meta-line" id="f-meta"></span>
+          <h2 id="f-title"></h2>
+          <p id="f-desc"></p>
+          <span id="f-link"></span>
+        </div>
+      </article>
+      <article class="tile t-free">
+        <span class="eyebrow" data-i18n="freeTitle"></span>
+        <div style="display:flex;flex-direction:column;gap:4px"><b id="free-title" style="font-size:1.15rem;font-weight:800"></b><small id="free-meta"></small></div>
+      </article>
+      <article class="tile t-count">
+        <span class="eyebrow" id="count-eyebrow"></span>
+        <div style="display:flex;flex-direction:column;gap:4px"><b class="big" id="count-n">–</b><small id="count-label"></small></div>
+      </article>
+      <article class="tile t-who">
+        <span class="eyebrow" data-i18n="withWho"></span>
+        <div class="who-btns" id="who-btns"></div>
+      </article>
+      <div id="cat-tiles" style="display:contents"></div>
+    </div>
+  </div>
+</section>
+
+<section class="month-now" id="month-now">
+  <div class="wrap">
+    <div class="mn-head">
+      <h2 data-i18n="monthTitle"></h2>
+      <span class="updated" id="updated"></span>
+    </div>
+    <div class="events" id="events"></div>
+  </div>
+</section>
+
+<div class="all-head" id="all">
+  <div class="wrap"><h2 class="sec-title" data-i18n="allTitle"></h2></div>
+</div>
+<div class="filters">
+  <div class="wrap">
+    <div class="row" id="who-row"><span class="lbl" data-i18n="who"></span></div>
+    <div class="row" id="cat-row"><span class="lbl" data-i18n="what"></span></div>
+    <div class="row">
+      <span class="lbl" data-i18n="budget"></span>
+      <span id="budget-row" class="row"></span>
+      <input id="q" class="search" type="search" autocomplete="off">
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap"><div class="grid" id="grid"></div></div>
+</main>
+
+<section class="agenda">
+  <div class="wrap">
+    <h2 data-i18n="agendaTitle"></h2>
+    <p class="sub" data-i18n="agendaSub"></p>
+    <div class="months" id="months"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="foot1"></span>
+    <span data-i18n="foot2"></span>
+  </div>
+</footer>
+
+<script>
+const UI = {
+  fr:{brand:"SaigonPlan",
+    heroTitle:"Que faire ce week-end à <mark>Saigon</mark> ?",
+    featured:"À la une", freeTitle:"Gratuit cette semaine", withWho:"Avec qui ?", allTitle:"Toutes les sorties",
+    countLabel:n=>(n>1?"événements":"événement")+" dans les 31 prochains jours",
+    fbTitle:"Rue piétonne Nguyễn Huệ", fbMeta:"Tous les week-ends · Q.1", fbDesc:"Concerts, fontaine et foule du soir : le cœur des événements de la ville.",
+    freeFb:"Rue piétonne Nguyễn Huệ", freeFbMeta:"Le soir · Q.1",
+    heroLead:"Musées, street food, rooftops, balades au bord de la rivière, spectacles et escapades d'une journée. Une sélection pensée pour les étrangers qui vivent ou passent à Hô Chi Minh-Ville.",
+    weekTitle:"À la une cette semaine", weekNote:"exemple",
+    weekLive:"mis à jour", monthTitle:"Ce mois-ci à Saigon", updatedAt:d=>"Mis à jour le "+d,
+    evLoading:"Chargement des événements…", evEmpty:"Les événements du mois apparaîtront ici après la prochaine mise à jour (lundi et jeudi).",
+    evOff:"Connectez-vous à claude.ai pour voir les événements à jour.", source:"Source", free:"Gratuit",
+    who:"Avec qui", what:"Quoi", budget:"Budget", search:"Rechercher (ex. café, musée, Q.5)…",
+    results:n=>n+" sortie"+(n>1?"s":""), empty:"Aucune sortie ne correspond. Essayez un autre filtre.",
+    tip:"Astuce", agendaTitle:"L'agenda de l'année", agendaSub:"Les grands rendez-vous qui reviennent chaque année. Les dates exactes changent : vérifiez avant de publier.",
+    foot1:"Prix indicatifs : Gratuit · ₫ moins de 100 000 VND · ₫₫ 100 000 à 500 000 VND · ₫₫₫ plus de 500 000 VND.",
+    foot2:"« Q.1 », « Q.3 »… désignent les anciens districts (quận). Depuis la réforme de juillet 2025 ils ont été fusionnés en quartiers (phường), mais tout le monde les utilise encore."},
+  en:{brand:"SaigonPlan",
+    heroTitle:"What to do this weekend in <mark>Saigon</mark>?",
+    featured:"Featured", freeTitle:"Free this week", withWho:"Who with?", allTitle:"All outings",
+    countLabel:n=>(n>1?"events":"event")+" in the next 31 days",
+    fbTitle:"Nguyễn Huệ Walking Street", fbMeta:"Every weekend · D1", fbDesc:"Concerts, the fountain and evening crowds: the heart of the city's events.",
+    freeFb:"Nguyễn Huệ Walking Street", freeFbMeta:"Evenings · D1",
+    heroLead:"Museums, street food, rooftops, riverside walks, shows and day trips. A curated guide for foreigners living in or visiting Ho Chi Minh City.",
+    weekTitle:"This week", weekNote:"example",
+    weekLive:"updated", monthTitle:"This month in Saigon", updatedAt:d=>"Updated "+d,
+    evLoading:"Loading events…", evEmpty:"This month's events will show here after the next update (Monday and Thursday).",
+    evOff:"Sign in to claude.ai to see the latest events.", source:"Source", free:"Free",
+    who:"With", what:"What", budget:"Budget", search:"Search (e.g. coffee, museum, D5)…",
+    results:n=>n+" outing"+(n>1?"s":""), empty:"Nothing matches. Try another filter.",
+    tip:"Tip", agendaTitle:"The year at a glance", agendaSub:"Big events that come back every year. Exact dates move, so check before you post.",
+    foot1:"Price guide: Free · ₫ under 100,000 VND · ₫₫ 100,000 to 500,000 VND · ₫₫₫ over 500,000 VND.",
+    foot2:"“D1”, “D3”… refer to the former districts (quận). Since the July 2025 reform they were merged into wards (phường), but everyone still uses them."},
+  vi:{brand:"SaigonPlan",
+    heroTitle:"Cuối tuần này đi đâu chơi ở <mark>Sài Gòn</mark>?",
+    featured:"Nổi bật", freeTitle:"Miễn phí tuần này", withWho:"Đi với ai?", allTitle:"Tất cả địa điểm",
+    countLabel:n=>"sự kiện trong 31 ngày tới",
+    fbTitle:"Phố đi bộ Nguyễn Huệ", fbMeta:"Mỗi cuối tuần · Q.1", fbDesc:"Hòa nhạc, đài phun nước và dòng người buổi tối: trung tâm các sự kiện của thành phố.",
+    freeFb:"Phố đi bộ Nguyễn Huệ", freeFbMeta:"Buổi tối · Q.1",
+    heroLead:"Bảo tàng, ăn vặt đường phố, rooftop, dạo bờ sông, biểu diễn nghệ thuật và những chuyến đi trong ngày. Cẩm nang dành cho người nước ngoài và cả người Sài Gòn muốn khám phá thành phố.",
+    weekTitle:"Nổi bật tuần này", weekNote:"ví dụ",
+    weekLive:"đã cập nhật", monthTitle:"Tháng này ở Sài Gòn", updatedAt:d=>"Cập nhật ngày "+d,
+    evLoading:"Đang tải sự kiện…", evEmpty:"Sự kiện trong tháng sẽ hiện ở đây sau lần cập nhật tới (thứ Hai và thứ Năm).",
+    evOff:"Đăng nhập claude.ai để xem các sự kiện mới nhất.", source:"Nguồn", free:"Miễn phí",
+    who:"Đi với ai", what:"Làm gì", budget:"Chi phí", search:"Tìm kiếm (vd: cà phê, bảo tàng, Q.5)…",
+    results:n=>n+" địa điểm", empty:"Không có kết quả phù hợp. Hãy thử bộ lọc khác.",
+    tip:"Mẹo", agendaTitle:"Lịch sự kiện trong năm", agendaSub:"Những dịp lớn diễn ra hằng năm. Ngày cụ thể thay đổi theo từng năm, hãy kiểm tra trước khi đăng.",
+    foot1:"Mức giá tham khảo: Miễn phí · ₫ dưới 100.000 đ · ₫₫ 100.000 đến 500.000 đ · ₫₫₫ trên 500.000 đ.",
+    foot2:"“Q.1”, “Q.3”… là các quận cũ. Từ đợt sắp xếp tháng 7/2025, quận đã được sáp nhập thành phường, nhưng mọi người vẫn quen gọi như vậy."}
+};
+const WHO = {solo:{fr:"Seul",en:"Solo",vi:"Một mình"},friends:{fr:"Entre amis",en:"Friends",vi:"Cùng bạn bè"},family:{fr:"En famille",en:"Family",vi:"Gia đình"}};
+const CATS = {
+  culture:{fr:"Culture & histoire",en:"Culture & history",vi:"Văn hóa & lịch sử"},
+  walk:{fr:"Balades",en:"Walks & outdoors",vi:"Dạo chơi"},
+  food:{fr:"Manger & café",en:"Food & coffee",vi:"Ăn uống & cà phê"},
+  night:{fr:"Soirées",en:"Nightlife",vi:"Về đêm"},
+  show:{fr:"Spectacles",en:"Shows",vi:"Biểu diễn"},
+  kids:{fr:"Pour les enfants",en:"For kids",vi:"Cho trẻ em"},
+  sport:{fr:"Sport",en:"Sport",vi:"Thể thao"},
+  trip:{fr:"Escapades",en:"Day trips",vi:"Đi trong ngày"}
+};
+const BUDGETS=["0","₫","₫₫","₫₫₫"];
+const FREE={fr:"Gratuit",en:"Free",vi:"Miễn phí"}, ALL={fr:"Tous",en:"All",vi:"Tất cả"};
+const LANGS=["fr","en","vi"];
+const budgetLabel=(b,l)=>b==="0"?FREE[l]:b;
+
+// d = district code; who = audiences; b = budget tier
+const A = [
+ {c:"culture",d:"1",who:["solo","friends","family"],b:"₫",
+  fr:["Palais de l'Indépendance","Le palais présidentiel de 1966, resté figé dans son décor d'époque, avec bunkers et salle de crise.","Arrivez à l'ouverture (8h) pour éviter les groupes."],
+  en:["Independence Palace","The 1966 presidential palace, frozen in its era décor, with bunkers and war rooms.","Arrive at opening (8am) to beat the tour groups."]},
+ {c:"culture",d:"3",who:["solo","friends"],b:"₫",
+  fr:["Musée des vestiges de la guerre","Le musée le plus visité de la ville. Fort et parfois dur, à prévoir avec des enfants plus grands.","Comptez 2 heures."],
+  en:["War Remnants Museum","The most visited museum in the city. Powerful and at times graphic, best with older kids.","Plan about 2 hours."]},
+ {c:"culture",d:"1",who:["solo","friends","family"],b:"0",
+  fr:["Poste centrale & cathédrale Notre-Dame","La poste de style colonial et la cathédrale en briques rouges, à deux pas l'une de l'autre.","Juste derrière, la rue des livres Nguyễn Văn Bình."],
+  en:["Central Post Office & Notre-Dame","The colonial-era post office and the red-brick cathedral, a minute apart.","Book Street Nguyễn Văn Bình is right behind."]},
+ {c:"culture",d:"1",who:["solo","friends"],b:"0",
+  fr:["Pagode de l'Empereur de Jade","Pagode taoïste de 1909, encens, statues sculptées et bassin aux tortues.","Tenue couvrante conseillée."],
+  en:["Jade Emperor Pagoda","A 1909 Taoist pagoda with incense, carved statues and a turtle pond.","Cover shoulders and knees."]},
+ {c:"culture",d:"5",who:["solo","friends","family"],b:"0",
+  fr:["Cholon, le quartier chinois","Temple Thiên Hậu, marché Bình Tây et boutiques de médecine traditionnelle.","Le matin, quand le marché est le plus animé."],
+  en:["Cholon, Chinatown","Thiên Hậu Temple, Bình Tây Market and traditional medicine shops.","Go in the morning when the market is busiest."]},
+ {c:"culture",d:"3",who:["solo","friends"],b:"0",
+  fr:["Église rose de Tân Định","L'église rose bonbon la plus photographiée de Saigon.","Belle lumière en fin d'après-midi."],
+  en:["Tân Định Pink Church","Saigon's most photographed candy-pink church.","Best light in late afternoon."]},
+ {c:"culture",d:"1",who:["solo","friends","family"],b:"₫",
+  fr:["Musée des Beaux-Arts","Trois bâtiments coloniaux jaunes, art vietnamien ancien et contemporain, souvent calme.","Le bâtiment principal vaut la visite pour son escalier."],
+  en:["Fine Arts Museum","Three yellow colonial buildings with old and modern Vietnamese art, usually quiet.","The main building's staircase alone is worth it."]},
+
+ {c:"walk",d:"1",who:["solo","friends","family"],b:"0",
+  fr:["Rue piétonne Nguyễn Huệ","Le cœur des événements : concerts, fontaine, foule du soir. Beaucoup de fêtes nationales s'y déroulent.","Le week-end après 19h pour l'ambiance."],
+  en:["Nguyễn Huệ Walking Street","The heart of city events: concerts, fountain, evening crowds. Many national celebrations happen here.","Weekends after 7pm for the atmosphere."]},
+ {c:"walk",d:"1",who:["solo","family"],b:"0",
+  fr:["Rue des livres Nguyễn Văn Bình","Une rue ombragée de librairies et de cafés, parfaite pour un dimanche lent.","Lancements de livres et ateliers certains week-ends."],
+  en:["Book Street Nguyễn Văn Bình","A shady street of bookshops and cafés, perfect for a slow Sunday.","Book launches and workshops some weekends."]},
+ {c:"walk",d:"1",who:["solo","friends","family"],b:"₫",
+  fr:["Bateau-bus sur la rivière Saigon","Depuis l'embarcadère Bạch Đằng, la ville vue de l'eau pour le prix d'un café.","Au coucher du soleil, côté droit du bateau à l'aller."],
+  en:["Saigon River bus","From Bạch Đằng pier, see the city from the water for the price of a coffee.","Go at sunset and sit on the right side outbound."]},
+ {c:"walk",d:"1",who:["solo","family"],b:"0",
+  fr:["Parc Tao Đàn au petit matin","Tai-chi, badminton et le fameux café des oiseaux chanteurs.","Avant 7h, c'est là que tout se passe."],
+  en:["Tao Đàn Park at dawn","Tai chi, badminton and the famous songbird café.","Before 7am is when it all happens."]},
+ {c:"walk",d:"TĐ",who:["friends","family"],b:"0",
+  fr:["Thủ Thiêm et la vue sur la skyline","De l'autre côté de la rivière, pelouses et vue sur le Q.1 illuminé.","Le pont piéton Thủ Thiêm rejoint le Q.1 à pied."],
+  en:["Thủ Thiêm skyline views","Across the river, lawns and views of District 1 lit up at night.","Walk back to D1 over the pedestrian bridge."]},
+ {c:"walk",d:"BT",who:["friends","family"],b:"₫₫",
+  fr:["Landmark 81 SkyView","L'observatoire du plus haut gratte-ciel du Vietnam.","Réservez en ligne, souvent moins cher."],
+  en:["Landmark 81 SkyView","Observation deck of Vietnam's tallest tower.","Book online, usually cheaper."]},
+
+ {c:"food",d:"4",who:["friends"],b:"₫",
+  fr:["Rue des escargots Vĩnh Khánh","Fruits de mer et escargots grillés sur des tabourets en plastique, ambiance garantie.","Montrez du doigt, ça marche très bien."],
+  en:["Vĩnh Khánh snail street","Grilled snails and seafood on plastic stools, buzzing every night.","Point and order, it works fine."]},
+ {c:"food",d:"10",who:["solo","friends"],b:"₫",
+  fr:["Ruelle Hồ Thị Kỷ","Marché aux fleurs le jour, ruelle de street food le soir.","Essayez le bánh tráng nướng (« pizza vietnamienne »)."],
+  en:["Hồ Thị Kỷ alley","Flower market by day, street-food alley by night.","Try bánh tráng nướng, the “Vietnamese pizza”."]},
+ {c:"food",d:"1",who:["solo","friends","family"],b:"₫",
+  fr:["Marché Bến Thành & food court","Le marché emblématique, et à côté un food court couvert pour goûter de tout.","Négociez au marché, pas au food court."],
+  en:["Bến Thành Market & food hall","The iconic market, with an indoor food hall nearby to taste a bit of everything.","Bargain in the market, not the food hall."]},
+ {c:"food",d:"1",who:["friends","solo"],b:"₫₫",
+  fr:["Street food tour à moto","Un guide vous emmène derrière une moto dans les quartiers où les touristes ne vont pas.","Génial pour les nouveaux arrivants."],
+  en:["Motorbike street-food tour","A guide takes you on the back of a bike into neighbourhoods tourists never see.","Great for newcomers."]},
+ {c:"food",d:"1",who:["friends","family"],b:"₫₫",
+  fr:["Cours de cuisine vietnamienne","Marché le matin, puis phở, nems et salade de papaye en atelier.","Une bonne idée de cadeau ou de sortie en couple."],
+  en:["Vietnamese cooking class","Market visit in the morning, then phở, spring rolls and papaya salad.","A good gift or date idea."]},
+ {c:"food",d:"1",who:["solo","friends"],b:"₫",
+  fr:["Immeuble des cafés, 42 Nguyễn Huệ","Un vieil immeuble rempli de petits cafés sur chaque étage, vue sur la rue piétonne.","L'ascenseur est payant, l'escalier gratuit."],
+  en:["Café Apartments, 42 Nguyễn Huệ","An old block packed with tiny cafés on every floor, overlooking the walking street.","The lift costs a little, the stairs are free."]},
+ {c:"food",d:"3",who:["solo","friends"],b:"₫",
+  fr:["Tournée des cafés vietnamiens","Cà phê sữa đá, café au sel, café à l'œuf, café coco : la ville se vit en terrasse.","Le café au sel vient de Huế, et il est addictif."],
+  en:["Vietnamese coffee crawl","Iced milk coffee, salt coffee, egg coffee, coconut coffee: the city lives on its terraces.","Salt coffee comes from Huế and it's addictive."]},
+
+ {c:"night",d:"1",who:["friends"],b:"₫₫₫",
+  fr:["Bars rooftop","Vue sur la ville et cocktails : Saigon est l'une des capitales du rooftop en Asie.","Code vestimentaire : pas de tongs ni de short."],
+  en:["Rooftop bars","City views and cocktails: Saigon is one of Asia's rooftop capitals.","Dress code: no flip-flops or shorts."]},
+ {c:"night",d:"1",who:["friends"],b:"₫",
+  fr:["Rue Bùi Viện","La rue piétonne des bars, néons et musique forte jusque tard.","Gardez votre téléphone en poche."],
+  en:["Bùi Viện Walking Street","The bar street: neon, loud music, open late.","Keep your phone in your pocket."]},
+ {c:"night",d:"1",who:["solo","friends"],b:"₫₫",
+  fr:["Jazz et musique live","Clubs de jazz et bars acoustiques avec des groupes locaux tous les soirs.","Réservez le vendredi et le samedi."],
+  en:["Jazz & live music","Jazz clubs and acoustic bars with local bands every night.","Book on Fridays and Saturdays."]},
+
+ {c:"show",d:"1",who:["solo","friends","family"],b:"₫₫₫",
+  fr:["Spectacle à l'Opéra de Saigon","Cirque contemporain et bambou (type AO Show) dans le bel opéra de 1900.","Sans paroles, parfait pour toute la famille."],
+  en:["Show at the Saigon Opera House","Contemporary bamboo circus (like the AO Show) in the 1900 opera house.","No dialogue, great for the whole family."]},
+ {c:"show",d:"3",who:["family","friends"],b:"₫₫",
+  fr:["Marionnettes sur l'eau","Un art né dans les rizières du nord, avec musique traditionnelle en live.","45 minutes, idéal avec des enfants."],
+  en:["Water puppet show","An art born in northern rice paddies, with live traditional music.","45 minutes, ideal with kids."]},
+
+ {c:"kids",d:"1",who:["family"],b:"₫",
+  fr:["Zoo et jardin botanique","L'un des plus vieux zoos du monde (1864), grands arbres et pique-nique.","Le matin, avant la chaleur."],
+  en:["Saigon Zoo & Botanical Gardens","One of the world's oldest zoos (1864), huge trees and picnic spots.","Go in the morning before the heat."]},
+ {c:"kids",d:"11",who:["family","friends"],b:"₫₫",
+  fr:["Parc Đầm Sen","Parc d'attractions et parc aquatique en pleine ville.","Évitez les jours fériés, très bondé."],
+  en:["Đầm Sen Park","Amusement park and water park in the city.","Avoid public holidays, very crowded."]},
+ {c:"kids",d:"TĐ",who:["family"],b:"₫₫",
+  fr:["Parc Suối Tiên","Un parc à thème bouddhiste kitsch et fascinant, avec plage artificielle.","Facile d'accès avec le métro ligne 1."],
+  en:["Suối Tiên Theme Park","A kitsch, fascinating Buddhist theme park with an artificial beach.","Easy to reach on Metro Line 1."]},
+
+ {c:"sport",d:"10",who:["friends","solo"],b:"₫",
+  fr:["Match de V.League au stade Thống Nhất","Ambiance de foot vietnamienne, tambours et fumigènes.","Billets au guichet le jour même."],
+  en:["V.League match at Thống Nhất Stadium","Vietnamese football atmosphere, drums and flares.","Tickets at the gate on match day."]},
+ {c:"sport",d:"*",who:["solo","friends","family"],b:"₫",
+  fr:["Pickleball","Le sport qui explose au Vietnam. Terrains partout, groupes ouverts aux débutants.","Super pour rencontrer du monde en arrivant."],
+  en:["Pickleball","The sport taking over Vietnam. Courts everywhere, beginner-friendly groups.","A great way to meet people when you arrive."]},
+ {c:"sport",d:"1",who:["solo","friends"],b:"0",
+  fr:["Running au bord de la rivière","Clubs de course gratuits le matin, quais de Bạch Đằng et Thủ Thiêm.","Départ vers 5h30 pour avoir de l'air frais."],
+  en:["Riverside running","Free morning run clubs along Bạch Đằng and Thủ Thiêm.","Start around 5:30am for cooler air."]},
+
+ {c:"trip",d:"CC",who:["friends","family"],b:"₫₫",
+  fr:["Tunnels de Củ Chi","Le réseau de tunnels de la guerre, à 1h30 de route.","Ben Dinh est plus fréquenté, Ben Duoc plus authentique."],
+  en:["Củ Chi Tunnels","The wartime tunnel network, 1.5 hours away.","Ben Dinh is busier, Ben Duoc feels more authentic."]},
+ {c:"trip",d:"MK",who:["friends","family","solo"],b:"₫₫",
+  fr:["Delta du Mékong","Marchés flottants, vergers et sampans à Mỹ Tho, Bến Tre ou Cần Thơ.","Les marchés flottants se voient tôt le matin."],
+  en:["Mekong Delta","Floating markets, orchards and sampans in Mỹ Tho, Bến Tre or Cần Thơ.","Floating markets happen early in the morning."]},
+ {c:"trip",d:"CG",who:["family","friends"],b:"₫₫",
+  fr:["Mangrove de Cần Giờ","Réserve de biosphère UNESCO, singes et forêt de palétuviers.","Les singes adorent les sacs : rien d'accessible."],
+  en:["Cần Giờ mangroves","UNESCO biosphere reserve with monkeys and mangrove forest.","The monkeys love bags, keep yours closed."]}
+];
+// Vietnamese: [title, description, tip], same order as A
+const VI_A = [
+ ["Dinh Độc Lập","Dinh Tổng thống xây năm 1966, vẫn giữ nguyên nội thất thời đó, cùng hầm ngầm và phòng chỉ huy.","Đến lúc mở cửa (8h) để tránh các đoàn khách."],
+ ["Bảo tàng Chứng tích Chiến tranh","Bảo tàng đông khách nhất thành phố. Nhiều hình ảnh mạnh, nên đi cùng trẻ lớn.","Dành khoảng 2 tiếng."],
+ ["Bưu điện Thành phố & Nhà thờ Đức Bà","Bưu điện kiến trúc Pháp và nhà thờ gạch đỏ, cách nhau chỉ một phút đi bộ.","Ngay phía sau là Đường sách Nguyễn Văn Bình."],
+ ["Chùa Ngọc Hoàng","Ngôi chùa Đạo giáo xây năm 1909, khói hương, tượng gỗ chạm khắc và hồ rùa.","Nên mặc trang phục kín đáo."],
+ ["Chợ Lớn","Hội quán Thiên Hậu, chợ Bình Tây và các tiệm thuốc bắc.","Đi buổi sáng khi chợ đông vui nhất."],
+ ["Nhà thờ Tân Định","Nhà thờ màu hồng được chụp ảnh nhiều nhất Sài Gòn.","Ánh sáng đẹp nhất vào cuối buổi chiều."],
+ ["Bảo tàng Mỹ thuật","Ba tòa nhà thời Pháp màu vàng, trưng bày mỹ thuật Việt Nam xưa và nay, thường khá yên tĩnh.","Riêng cầu thang tòa nhà chính đã đáng ghé."],
+ ["Phố đi bộ Nguyễn Huệ","Trung tâm các sự kiện của thành phố: hòa nhạc, đài phun nước, đông vui buổi tối. Nhiều lễ hội lớn diễn ra ở đây.","Cuối tuần sau 19h là vui nhất."],
+ ["Đường sách Nguyễn Văn Bình","Con đường rợp bóng cây với nhà sách và quán cà phê, hợp cho một ngày Chủ nhật thong thả.","Một số cuối tuần có ra mắt sách và workshop."],
+ ["Buýt đường sông Sài Gòn","Từ bến Bạch Đằng, ngắm thành phố từ mặt sông với giá bằng một ly cà phê.","Đi lúc hoàng hôn, ngồi bên phải khi đi."],
+ ["Công viên Tao Đàn buổi sáng sớm","Thái cực quyền, cầu lông và quán cà phê chim nổi tiếng.","Trước 7h là lúc nhộn nhịp nhất."],
+ ["Ngắm toàn cảnh từ Thủ Thiêm","Bên kia sông, bãi cỏ rộng và view Quận 1 lên đèn.","Đi bộ về Quận 1 qua cầu đi bộ."],
+ ["Landmark 81 SkyView","Đài quan sát của tòa nhà cao nhất Việt Nam.","Đặt vé online thường rẻ hơn."],
+ ["Phố ốc Vĩnh Khánh","Ốc và hải sản nướng trên ghế nhựa, tối nào cũng nhộn nhịp.","Chỉ tay để gọi món, rất dễ."],
+ ["Hẻm Hồ Thị Kỷ","Ban ngày là chợ hoa, buổi tối là hẻm ăn vặt.","Thử bánh tráng nướng."],
+ ["Chợ Bến Thành & khu ẩm thực","Ngôi chợ biểu tượng, gần đó có khu ẩm thực trong nhà để nếm đủ món.","Trả giá ở chợ, không trả giá ở khu ẩm thực."],
+ ["Tour ẩm thực bằng xe máy","Hướng dẫn viên chở bạn đến những khu phố ít khách du lịch biết.","Rất hợp cho người mới đến."],
+ ["Lớp học nấu món Việt","Đi chợ buổi sáng, rồi học nấu phở, chả giò và gỏi đu đủ.","Ý tưởng quà tặng hoặc buổi hẹn hò."],
+ ["Chung cư cà phê 42 Nguyễn Huệ","Tòa nhà cũ với quán cà phê nhỏ ở mỗi tầng, nhìn xuống phố đi bộ.","Thang máy mất phí, thang bộ miễn phí."],
+ ["Đi một vòng cà phê Việt","Cà phê sữa đá, cà phê muối, cà phê trứng, cà phê dừa: thành phố sống trên vỉa hè quán xá.","Cà phê muối đến từ Huế, uống là ghiền."],
+ ["Quán bar rooftop","Ngắm thành phố và thưởng thức cocktail: Sài Gòn là một trong những thủ phủ rooftop của châu Á.","Không mặc quần đùi, không đi dép tông."],
+ ["Phố đi bộ Bùi Viện","Phố bar với đèn neon và nhạc lớn đến khuya.","Giữ điện thoại trong túi."],
+ ["Jazz và nhạc sống","Câu lạc bộ jazz và quán acoustic với ban nhạc địa phương mỗi tối.","Đặt chỗ trước vào thứ Sáu và thứ Bảy."],
+ ["Xem show tại Nhà hát Thành phố","Xiếc tre đương đại (như AO Show) trong nhà hát xây năm 1900.","Không có lời thoại, cả gia đình đều xem được."],
+ ["Múa rối nước","Môn nghệ thuật ra đời từ ruộng lúa miền Bắc, có nhạc dân tộc biểu diễn trực tiếp.","45 phút, rất hợp với trẻ nhỏ."],
+ ["Thảo Cầm Viên","Một trong những vườn thú lâu đời nhất thế giới (1864), cây cổ thụ và chỗ picnic.","Đi buổi sáng trước khi trời nóng."],
+ ["Công viên Đầm Sen","Công viên giải trí và công viên nước ngay trong thành phố.","Tránh ngày lễ vì rất đông."],
+ ["Khu du lịch Suối Tiên","Công viên chủ đề Phật giáo độc đáo, có cả biển nhân tạo.","Đi Metro số 1 rất tiện."],
+ ["Xem V.League ở sân Thống Nhất","Không khí bóng đá Việt với trống và cổ động viên cuồng nhiệt.","Mua vé tại quầy trong ngày thi đấu."],
+ ["Pickleball","Môn thể thao đang bùng nổ ở Việt Nam. Sân ở khắp nơi, nhiều nhóm chào đón người mới.","Cách tuyệt vời để làm quen bạn mới."],
+ ["Chạy bộ ven sông","Các câu lạc bộ chạy miễn phí buổi sáng dọc Bạch Đằng và Thủ Thiêm.","Xuất phát khoảng 5h30 cho mát."],
+ ["Địa đạo Củ Chi","Hệ thống địa đạo thời chiến, cách trung tâm khoảng 1 tiếng 30 phút.","Bến Đình đông khách hơn, Bến Dược giữ nét nguyên sơ hơn."],
+ ["Miền Tây sông nước","Chợ nổi, vườn trái cây và xuồng ba lá ở Mỹ Tho, Bến Tre hoặc Cần Thơ.","Chợ nổi họp từ sáng sớm."],
+ ["Rừng ngập mặn Cần Giờ","Khu dự trữ sinh quyển UNESCO với đàn khỉ và rừng đước.","Khỉ rất thích túi xách, hãy giữ chặt."]
+];
+A.forEach((a,i)=>{ if(VI_A[i]) a.vi=VI_A[i]; });
+
+const DIST = {fr:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Mékong","CG":"Cần Giờ","*":"Partout"},
+              en:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Mekong","CG":"Cần Giờ","*":"Citywide"},
+              vi:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Miền Tây","CG":"Cần Giờ","*":"Toàn thành phố"}};
+const distLabel=(d,l)=>/^\d+$/.test(d)?(l==="en"?"D"+d:"Q."+d):DIST[l][d];
+
+const WEEK = [
+  {d:"SAM\nSAT\nT7",fr:["Rue piétonne Nguyễn Huệ","Concerts et animations du week-end, Q.1"],en:["Nguyễn Huệ Walking Street","Weekend concerts and events, D1"],vi:["Phố đi bộ Nguyễn Huệ","Hòa nhạc và hoạt động cuối tuần, Q.1"]},
+  {d:"FIN\nNOV\nCUỐI T11",fr:["Illuminations de Noël","Les rues du Q.1 et la cathédrale s'illuminent"],en:["Christmas lights","D1 streets and the cathedral light up"],vi:["Đèn trang trí Giáng sinh","Đường phố Q.1 và nhà thờ lên đèn"]},
+  {d:"DÉC\nDEC\nT12",fr:["Marathon de HCMC","Inscriptions et parcours dans le centre (à vérifier)"],en:["HCMC Marathon","Sign-ups and city-centre route (to confirm)"],vi:["Marathon TP.HCM","Đăng ký và lộ trình trung tâm (cần xác nhận)"]}
+];
+const MONTHS = [
+  {fr:["Janvier – février","Rue des fleurs du Têt sur Nguyễn Huệ","Rue des livres du Têt","Feux d'artifice du Nouvel An lunaire"],
+   en:["January – February","Tết flower street on Nguyễn Huệ","Tết book street","Lunar New Year fireworks"],
+   vi:["Tháng 1 – tháng 2","Đường hoa Nguyễn Huệ dịp Tết","Đường sách Tết","Bắn pháo hoa đón Tết Nguyên đán"]},
+  {fr:["Mars","Festival de l'Áo Dài","Festival de la rivière Saigon (certaines années)"],
+   en:["March","Áo Dài Festival","Saigon River Festival (some years)"],
+   vi:["Tháng 3","Lễ hội Áo dài","Lễ hội Sông nước TP.HCM (một số năm)"]},
+  {fr:["Avril – mai","30 avril : Jour de la Réunification, défilés et feux d'artifice","1er mai : Fête du travail, long week-end"],
+   en:["April – May","30 April: Reunification Day, parades and fireworks","1 May: Labour Day long weekend"],
+   vi:["Tháng 4 – tháng 5","30/4: Ngày Thống nhất, diễu hành và pháo hoa","1/5: Quốc tế Lao động, kỳ nghỉ dài"]},
+  {fr:["Juin – juillet","Fête des fruits du Sud au parc Suối Tiên","Saison des pluies : musées et cafés"],
+   en:["June – July","Southern Fruit Festival at Suối Tiên","Rainy season: museums and cafés"],
+   vi:["Tháng 6 – tháng 7","Lễ hội Trái cây Nam Bộ ở Suối Tiên","Mùa mưa: bảo tàng và quán cà phê"]},
+  {fr:["Août – septembre","2 septembre : Fête nationale et feux d'artifice","Mi-automne : rue des lanternes Lương Nhữ Học (Q.5)"],
+   en:["August – September","2 September: National Day and fireworks","Mid-Autumn: lantern street Lương Nhữ Học (D5)"],
+   vi:["Tháng 8 – tháng 9","2/9: Quốc khánh và pháo hoa","Trung thu: phố lồng đèn Lương Nhữ Học (Q.5)"]},
+  {fr:["Octobre – décembre","Grands événements sportifs (ex. ouverture des Jeux nationaux)","Noël à la cathédrale et sur Bùi Viện","31 décembre : compte à rebours et feux d'artifice"],
+   en:["October – December","Major sports events (e.g. National Games opening)","Christmas at the cathedral and on Bùi Viện","31 December: countdown and fireworks"],
+   vi:["Tháng 10 – tháng 12","Sự kiện thể thao lớn (vd: khai mạc Đại hội Thể thao toàn quốc)","Giáng sinh ở nhà thờ Đức Bà và phố Bùi Viện","31/12: đếm ngược và bắn pháo hoa"]}
+];
+
+let lang="fr", who="all", cat="all", budget="all", q="";
+{ const nav=(navigator.language||"").slice(0,2).toLowerCase(); lang=LANGS.includes(nav)?nav:"en"; }
+try{ const s=localStorage.getItem("saigonplan-lang"); if(LANGS.includes(s)) lang=s; }catch(e){}
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function chip(label,active,onClick,id){
+  const b=document.createElement("button");
+  b.type="button"; b.className="chip"; b.textContent=label; b.id=id;
+  b.setAttribute("aria-pressed",active?"true":"false");
+  b.addEventListener("click",onClick); return b;
+}
+function renderFilters(){
+  const all=ALL[lang];
+  const wr=$("#who-row"); wr.querySelectorAll(".chip").forEach(n=>n.remove());
+  wr.append(chip(all,who==="all",()=>{who="all";render()},"who-all"));
+  for(const k in WHO) wr.append(chip(WHO[k][lang],who===k,()=>{who=k;render()},"who-"+k));
+  const cr=$("#cat-row"); cr.querySelectorAll(".chip").forEach(n=>n.remove());
+  cr.append(chip(all,cat==="all",()=>{cat="all";render()},"cat-all"));
+  for(const k in CATS) cr.append(chip(CATS[k][lang],cat===k,()=>{cat=k;render()},"cat-"+k));
+  const br=$("#budget-row"); br.innerHTML="";
+  br.append(chip(all,budget==="all",()=>{budget="all";render()},"b-all"));
+  BUDGETS.forEach((b,i)=>br.append(chip(budgetLabel(b,lang),budget===b,()=>{budget=b;render()},"b-"+i)));
+}
+function renderStatic(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=UI[lang][el.dataset.i18n]});
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{el.innerHTML=UI[lang][el.dataset.i18nHtml]});
+  $("#q").placeholder=UI[lang].search;
+  LANGS.forEach(l=>$("#btn-"+l).setAttribute("aria-pressed",lang===l));
+  renderEvents();
+  $("#months").innerHTML=MONTHS.map(m=>{const t=m[lang];
+    return `<div class="month"><h3>${esc(t[0])}</h3><ul>${t.slice(1).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`}).join("");
+}
+function renderGrid(){
+  const needle=q.trim().toLowerCase();
+  const list=A.filter(a=>(who==="all"||a.who.includes(who))&&(cat==="all"||a.c===cat)&&(budget==="all"||a.b===budget)
+    &&(!needle||LANGS.map(l=>(a[l]||[]).join(" ")+" "+distLabel(a.d,l)+" "+CATS[a.c][l]).join(" ").toLowerCase().includes(needle)));
+  $("#count").textContent=UI[lang].results(list.length);
+  $("#grid").innerHTML=list.length?list.map(a=>{const t=a[lang]||a.en;
+    return `<article class="card">
+      <div class="card-top"><span class="cat">${esc(CATS[a.c][lang])}</span><span class="sign">${esc(distLabel(a.d,lang))}</span></div>
+      <h3>${esc(t[0])}</h3><p>${esc(t[1])}</p>
+      <div class="tip"><b>${UI[lang].tip} :</b> ${esc(t[2])}</div>
+      <div class="meta"><span class="pill budget">${esc(budgetLabel(a.b,lang))}</span>${a.who.map(w=>`<span class="pill">${esc(WHO[w][lang])}</span>`).join("")}</div>
+    </article>`}).join(""):`<div class="empty">${UI[lang].empty}</div>`;
+}
+// ---- Live events from the page database (filled Monday and Thursday by a scheduled task) ----
+let EVENTS=null, META=null, evState="loading"; // loading | ready | off
+const iso=d=>d.toISOString().slice(0,10);
+function todayHCM(){return new Date(Date.now()+7*3600e3).toISOString().slice(0,10)} // UTC+7
+function addDays(s,n){const d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return iso(d)}
+const MON={fr:["janv","févr","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],vi:["Th1","Th2","Th3","Th4","Th5","Th6","Th7","Th8","Th9","Th10","Th11","Th12"]};
+const WD={fr:["dim","lun","mar","mer","jeu","ven","sam"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],vi:["CN","T2","T3","T4","T5","T6","T7"]};
+function dayBox(s){const d=new Date(s+"T00:00:00Z");return {wd:WD[lang][d.getUTCDay()],day:d.getUTCDate(),mon:MON[lang][d.getUTCMonth()]}}
+function fmtDate(s){const b=dayBox(s);return b.day+" "+b.mon}
+function safeUrl(u){return typeof u==="string"&&/^https:\/\//.test(u)?u:null}
+function evText(e){const t=(e&&e[lang])||e.en||e.fr||{};return {title:String(t.title||""),desc:String(t.desc||"")}}
+function inRange(e,from,to){const s=String(e.start||""),en=String(e.end||e.start||"");return s&&s<=to&&en>=from}
+function sortEv(a,b){return String(a.start).localeCompare(String(b.start))||String(a.time||"").localeCompare(String(b.time||""))}
+
+function setText(id,t){$("#"+id).textContent=t}
+function renderEvents(){
+  const today=todayHCM();
+  const box=$("#events"), upd=$("#updated"), U=UI[lang];
+  const month=(evState==="ready"&&EVENTS)?EVENTS.filter(e=>inRange(e,today,addDays(today,31))).sort(sortEv):[];
+  // Feature tile: the next event starting from today, else the earliest ongoing one, else a fixed pick
+  const upcoming=month.filter(e=>String(e.start)>=today);
+  const f=upcoming[0]||month[0];
+  if(f){const t=evText(f);const range=f.end&&f.end!==f.start?" → "+fmtDate(String(f.end)):"";
+    setText("f-title",t.title); setText("f-desc",t.desc);
+    setText("f-meta",fmtDate(String(f.start))+range+" · "+distLabel(String(f.district||"*"),lang)+(f.time?" · "+f.time:""));
+    const u=safeUrl(f.source); $("#f-link").innerHTML=u?`<a href="${esc(u)}" target="_blank" rel="noopener">${U.source} ↗</a>`:"";
+  }else{setText("f-title",U.fbTitle);setText("f-desc",U.fbDesc);setText("f-meta",U.fbMeta);$("#f-link").innerHTML=""}
+  // Free tile: first free event in the next 7 days
+  const free=month.find(e=>String(e.price)==="0"&&e!==f&&inRange(e,today,addDays(today,7)))||month.find(e=>String(e.price)==="0"&&inRange(e,today,addDays(today,7)));
+  if(free){setText("free-title",evText(free).title);setText("free-meta",fmtDate(String(free.start)<today?today:String(free.start))+" · "+distLabel(String(free.district||"*"),lang))}
+  else{setText("free-title",U.freeFb);setText("free-meta",U.freeFbMeta)}
+  // Count tile
+  if(evState==="ready"){setText("count-eyebrow",U.monthTitle);setText("count-n",String(month.length));setText("count-label",U.countLabel(month.length))}
+  else{setText("count-eyebrow",U.allTitle);setText("count-n",String(A.length));setText("count-label",U.results(A.length))}
+  if(evState!=="ready"||!EVENTS||!EVENTS.length){
+    box.innerHTML=`<div class="ev-empty">${evState==="loading"?U.evLoading:evState==="off"?U.evOff:U.evEmpty}</div>`;
+    upd.textContent=""; return;
+  }
+  box.innerHTML=month.length?month.map(e=>{const t=evText(e);const b=dayBox(String(e.start));const u=safeUrl(e.source);
+    const range=e.end&&e.end!==e.start?" → "+fmtDate(String(e.end)):"";
+    return `<article class="ev"><div class="day"><span>${esc(b.wd)}</span><b>${b.day}</b><span>${esc(b.mon)}</span></div>
+      <div style="min-width:0"><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p>
+      <div class="where"><span class="sign">${esc(distLabel(String(e.district||"*"),lang))}</span>
+      ${e.place?`<span>${esc(e.place)}</span>`:""}${e.time?`<span>· ${esc(e.time)}</span>`:""}${range?`<span>${esc(range)}</span>`:""}
+      ${e.price?`<span class="pill budget">${esc(budgetLabel(String(e.price),lang))}</span>`:""}
+      ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${U.source} ↗</a>`:""}</div></div></article>`}).join("")
+    :`<div class="ev-empty">${U.evEmpty}</div>`;
+  upd.textContent=META&&META.updatedAt?U.updatedAt(fmtDate(String(META.updatedAt).slice(0,10))):"";
+}
+
+// Bento shortcuts: who-with buttons and category tiles jump to the filtered list
+const TILE_CATS=["culture","food","night","kids"];
+function goAll(){const el=$("#all");if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+function renderBento(){
+  const wb=$("#who-btns"); wb.innerHTML="";
+  for(const k in WHO){const b=document.createElement("button");b.type="button";b.id="tile-who-"+k;b.textContent=WHO[k][lang];
+    b.setAttribute("aria-pressed",who===k?"true":"false");b.addEventListener("click",()=>{who=who===k?"all":k;render();if(who!=="all")goAll()});wb.append(b)}
+  const ct=$("#cat-tiles"); ct.innerHTML="";
+  TILE_CATS.forEach(k=>{const n=A.filter(a=>a.c===k).length;const b=document.createElement("button");b.type="button";b.className="tile t-cat";b.id="tile-cat-"+k;
+    b.innerHTML=`<b>${esc(CATS[k][lang])}</b><small>${esc(UI[lang].results(n))}</small>`;
+    b.addEventListener("click",()=>{cat=k;render();goAll()});ct.append(b)});
+}
+
+// Events come from events.json, next to this page (updated Monday and Thursday)
+(async()=>{
+  try{
+    const r=await fetch("events.json",{cache:"no-cache"});
+    if(!r.ok) throw new Error(r.status);
+    const data=await r.json();
+    EVENTS=Array.isArray(data.events)?data.events:[]; META={updatedAt:data.updatedAt||""}; evState="ready";
+  }catch(e){ EVENTS=[]; evState="ready"; }
+  renderEvents();
+})();
+
+function render(){renderFilters();renderGrid();renderBento()}
+function setLang(l){lang=l;try{localStorage.setItem("saigonplan-lang",l)}catch(e){};renderStatic();render()}
+
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+$("#q").addEventListener("input",e=>{q=e.target.value;renderGrid()});
+renderStatic(); render();
+</script>
+</body>
+</html>

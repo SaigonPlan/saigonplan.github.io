@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-14",
+  "events": [
+    {
+      "id": "2026-07-01-ao-show", "start": "2026-07-01", "end": "2026-12-31", "time": "18:00", "district": "1",
+      "place": "Opéra de Saigon / Saigon Opera House", "price": "₫₫₫", "cat": "show",
+      "source": "https://www.hostelworld.com/events/e/6a51b89236228b8c47ccd7a2/ao-show/",
+      "fr": {"title": "AO Show à l'Opéra", "desc": "Cirque en bambou et musique live inspirés de la vie du Sud : un classique pour une première visite, même sans parler vietnamien. Séances jusqu'au 31 décembre, en général à 18h, plus 20h30 les 2, 9, 16, 25 et 31 décembre ; à vérifier à la réservation."},
+      "en": {"title": "AO Show at the Opera House", "desc": "Bamboo acrobatics and live music inspired by southern village life, no Vietnamese needed. Shows run up to New Year's Eve: usually 6 pm, plus 8:30 pm on 2, 9, 16, 25 and 31 December; check when booking."},
+      "vi": {"title": "AO Show tại Nhà hát Thành phố", "desc": "Xiếc tre và nhạc sống lấy cảm hứng từ đời sống làng quê Nam Bộ, không cần biết tiếng Việt vẫn xem được. Diễn đến hết 31/12, thường lúc 18h, thêm suất 20h30 các ngày 2, 9, 16, 25 và 31/12; kiểm tra lại khi đặt vé."}
+    },
+    {
+      "id": "2026-11-14-expo-toan-dan-tien", "start": "2026-11-14", "end": "2027-01-24", "time": "09:00", "district": "4",
+      "place": "Entrepôt F, port de Saigon / Warehouse F, Saigon Port (5 Nguyễn Tất Thành)", "price": "", "cat": "culture",
+      "source": "https://vietcetera.com/en/toan-dan-tien-three-worlds-of-vietnamese-life-from-rural-landscapes-to-the-urban-grid-and-the-cosmos",
+      "fr": {"title": "Expo « Toàn – Dân – Tiến » au port de Saigon", "desc": "Une quarantaine de grandes toiles et d'installations de trois peintres vietnamiens, dans un entrepôt de 2 000 m² près de Bến Nhà Rồng. Ouvert de 9h à 20h ; tarif de la prolongation pas encore annoncé."},
+      "en": {"title": "\"Toàn – Dân – Tiến\" exhibition at Saigon Port", "desc": "Around 40 large paintings and installations by three Vietnamese artists, in a 2,000 m² warehouse next to the Nhà Rồng wharf. Open 9 am–8 pm; ticket details for the extended run not yet announced."},
+      "vi": {"title": "Triển lãm « Toàn – Dân – Tiến » tại Cảng Sài Gòn", "desc": "Khoảng 40 tranh khổ lớn và tác phẩm sắp đặt của ba họa sĩ Việt Nam, trong nhà kho 2.000 m² gần Bến Nhà Rồng. Mở cửa 9h–20h; giá vé đợt kéo dài chưa được công bố."}
+    },
+    {
+      "id": "2026-12-05-tan-my-dieu-ky", "start": "2026-12-05", "end": "2027-02-05", "time": "", "district": "7",
+      "place": "Place Tân Mỹ, Phú Mỹ Hưng / Tân Mỹ Square, Phú Mỹ Hưng", "price": "", "cat": "kids",
+      "source": "https://www.sggp.org.vn/khai-mac-chuoi-chuong-trinh-tan-my-dieu-ky-post885336.html",
+      "fr": {"title": "« Tân Mỹ diệu kỳ » à Phú Mỹ Hưng", "desc": "Deux mois de fête jusqu'au Têt : stands de cuisine vietnamienne et étrangère, artisanat de villages de métier, jeux traditionnels et ateliers. Une sortie facile en famille le soir, au cœur de Phú Mỹ Hưng."},
+      "en": {"title": "\"Tân Mỹ Wonders\" in Phú Mỹ Hưng", "desc": "A two-month festive programme running up to Tết: Vietnamese and international food stalls, craft-village makers, folk games and hands-on workshops. An easy family evening out in Phú Mỹ Hưng."},
+      "vi": {"title": "« Tân Mỹ diệu kỳ » ở Phú Mỹ Hưng", "desc": "Hai tháng lễ hội đến Tết: gian hàng ẩm thực Việt và quốc tế, nghệ nhân làng nghề, trò chơi dân gian và workshop. Buổi tối đi chơi cùng gia đình rất tiện ngay giữa Phú Mỹ Hưng."}
+    },
+    {
+      "id": "2026-12-19-orchestars-two-christmases", "start": "2026-12-19", "end": "2026-12-20", "time": "", "district": "1",
+      "place": "Hôtel Renaissance Riverside Saigon / Renaissance Riverside Hotel Saigon", "price": "", "cat": "show",
+      "source": "https://vir.com.vn/orchestars-to-hold-a-tale-of-two-christmases-2026-symphonic-concert-167000.html",
+      "fr": {"title": "« A Tale of Two Christmases » par OrcheStars", "desc": "Concert symphonique de Noël avec orchestre de chambre et chœur d'enfants, quatre représentations sur deux jours. Un joli moment en famille ; horaires et billets sur les réseaux d'OrcheStars."},
+      "en": {"title": "OrcheStars: \"A Tale of Two Christmases\"", "desc": "A symphonic Christmas concert with a chamber orchestra and children's choir, four performances over the weekend. A lovely family outing; check OrcheStars' pages for times and tickets."},
+      "vi": {"title": "OrcheStars: « A Tale of Two Christmases »", "desc": "Hòa nhạc Giáng sinh với dàn nhạc thính phòng và dàn hợp xướng thiếu nhi, bốn suất diễn trong hai ngày. Một buổi tối đẹp cho cả gia đình; xem giờ diễn và vé trên trang của OrcheStars."}
+    },
+    {
+      "id": "2026-12-24-noel-centre-ville", "start": "2026-12-24", "time": "", "district": "1",
+      "place": "Centre-ville, rue Nguyễn Huệ et cathédrale / Downtown, Nguyễn Huệ & cathedral area", "price": "0", "cat": "walk",
+      "source": "https://www.vietnamtourism.com/en/christmas-in-vietnam-2026-where-to-celebrate-from-saigon-s-cathedral-to-phat-diem",
+      "fr": {"title": "Réveillon de Noël au centre-ville", "desc": "Sapins géants, illuminations sur Nguyễn Huệ et foule autour des églises : toute la ville sort le soir du 24. Allez-y à pied, la circulation est saturée."},
+      "en": {"title": "Christmas Eve downtown", "desc": "Giant trees, lights on Nguyễn Huệ and crowds around the churches: the whole city comes out on the 24th. Walk in, as traffic is gridlocked."},
+      "vi": {"title": "Đêm Giáng sinh ở trung tâm", "desc": "Cây thông khổng lồ, đèn trang trí trên Nguyễn Huệ và dòng người quanh các nhà thờ: cả thành phố xuống phố đêm 24. Nên đi bộ vì đường rất kẹt xe."}
+    },
+    {
+      "id": "2026-12-25-festival-ho-do", "start": "2026-12-25", "end": "2026-12-27", "time": "", "district": "1",
+      "place": "Rue Lê Lợi et rue piétonne Nguyễn Huệ / Lê Lợi St & Nguyễn Huệ Walking Street", "price": "0", "cat": "show",
+      "source": "https://daibieunhandan.vn/nhieu-nghe-si-noi-tieng-tham-gia-lien-hoan-am-nhac-quoc-te-tp-ho-chi-minh-ho-do-2026-10444055.html",
+      "fr": {"title": "Festival international de musique Hò Dô", "desc": "6e édition : trois soirs de concerts gratuits en plein air, du 25 au 27 décembre, sur la rue Lê Lợi et la rue piétonne Nguyễn Huệ. Artistes vietnamiens connus à l'affiche ; arrivez tôt pour être près de la scène."},
+      "en": {"title": "Hò Dô International Music Festival", "desc": "6th edition: three nights of free open-air concerts, 25–27 December, on Lê Lợi Street and Nguyễn Huệ Walking Street. Big Vietnamese names on the bill; come early if you want to be near the stage."},
+      "vi": {"title": "Liên hoan Âm nhạc Quốc tế Hò Dô", "desc": "Lần thứ 6: ba đêm hòa nhạc ngoài trời miễn phí từ 25 đến 27/12 trên đường Lê Lợi và phố đi bộ Nguyễn Huệ. Nhiều nghệ sĩ Việt nổi tiếng; đến sớm nếu muốn đứng gần sân khấu."}
+    },
+    {
+      "id": "2026-12-26-say-hi-2027", "start": "2026-12-26", "time": "", "district": "TĐ",
+      "place": "Parc riverain de Saigon, quai Tôn Đức Thắng et rue Nguyễn Huệ / Saigon Riverside Park, Tôn Đức Thắng & Nguyễn Huệ", "price": "", "cat": "show",
+      "source": "https://vietnamnet.vn/en/ho-chi-minh-city-approves-say-hi-2027-concert-along-saigon-river-2573959.html",
+      "fr": {"title": "Concert « Say Hi 2027 » au bord de la rivière", "desc": "Grand concert du Nouvel An sur trois sites le long de la rivière Saigon, avec 10 minutes de feu d'artifice vers 23h20. Approuvé « sur le principe » par la ville : programme et billets pas encore annoncés."},
+      "en": {"title": "\"Say Hi 2027\" riverside concert", "desc": "Big New Year concert across three riverside spots, with a 10-minute fireworks show around 11:20 pm. Approved in principle by the city; line-up and tickets not yet announced."},
+      "vi": {"title": "Đại nhạc hội « Say Hi 2027 » bên sông Sài Gòn", "desc": "Đại nhạc hội chào năm mới tại ba điểm ven sông, có 10 phút bắn pháo hoa khoảng 23h20. Thành phố đã chấp thuận chủ trương; danh sách nghệ sĩ và vé chưa được công bố."}
+    },
+    {
+      "id": "2026-12-31-reveillon-nouvel-an", "start": "2026-12-31", "time": "", "district": "*",
+      "place": "Rue piétonne Nguyễn Huệ, Thủ Thiêm et autres sites / Nguyễn Huệ Walking Street, Thủ Thiêm & other sites", "price": "0", "cat": "night",
+      "source": "https://daibieunhandan.vn/tp-ho-chi-minh-chuoi-hoat-dong-dac-sac-chao-don-tet-duong-lich-nam-2027-10445999.html",
+      "fr": {"title": "Réveillon 2027 : compte à rebours et feux d'artifice", "desc": "Animations « compte à rebours » sur la rue Nguyễn Huệ du 28 au 31 décembre, projections 3D sur l'Hôtel de ville, le Rex et l'Opéra, puis 15 minutes de feux d'artifice à minuit (entrée du tunnel de Thủ Thiêm, Bình Dương et Vũng Tàu). Venez à pied : le centre est fermé à la circulation."},
+      "en": {"title": "New Year's Eve 2027: countdown & fireworks", "desc": "Countdown events on Nguyễn Huệ from 28 to 31 December, 3D light shows on City Hall, the Rex and the Opera House, then 15 minutes of fireworks at midnight (by the Thủ Thiêm tunnel, in Bình Dương and in Vũng Tàu). Walk in: downtown streets close to traffic."},
+      "vi": {"title": "Đón năm mới 2027: đếm ngược và pháo hoa", "desc": "Hoạt động đếm ngược trên phố đi bộ Nguyễn Huệ từ 28 đến 31/12, trình chiếu 3D trên trụ sở UBND Thành phố, khách sạn Rex và Nhà hát Thành phố, rồi 15 phút pháo hoa lúc 0h (khu vực hầm Thủ Thiêm, Bình Dương và Vũng Tàu). Nên đi bộ vì đường trung tâm cấm xe."}
+    },
+    {
+      "id": "2026-12-31-vung-tau-khoi-song-binh-minh", "start": "2026-12-31", "end": "2027-01-03", "time": "", "district": "*",
+      "place": "Parc Thùy Vân, Vũng Tàu / Thùy Vân Park, Vũng Tàu", "price": "", "cat": "trip",
+      "source": "https://daibieunhandan.vn/tp-ho-chi-minh-chuoi-hoat-dong-dac-sac-chao-don-tet-duong-lich-nam-2027-10445999.html",
+      "fr": {"title": "« Khơi sóng bình minh 2027 » à Vũng Tàu", "desc": "Quatre jours de fête au bord de la mer pour le Nouvel An, du 31 décembre au 3 janvier, avec un feu d'artifice à minuit. Idéal pour fuir la foule du centre-ville : réservez l'hôtel ou le ferry tôt."},
+      "en": {"title": "\"Khơi sóng bình minh 2027\" in Vũng Tàu", "desc": "Four days of seaside New Year festivities, 31 December to 3 January, including midnight fireworks. A good way to escape the downtown crush; book your hotel or fast boat early."},
+      "vi": {"title": "« Khơi sóng bình minh 2027 » ở Vũng Tàu", "desc": "Bốn ngày lễ hội đón năm mới bên biển, từ 31/12 đến 3/1, có bắn pháo hoa lúc 0h. Lựa chọn hay để tránh đám đông ở trung tâm; nên đặt khách sạn hoặc tàu cao tốc sớm."}
+    },
+    {
+      "id": "2027-01-03-coastal-sunrise-run-vung-tau", "start": "2027-01-03", "time": "", "district": "*",
+      "place": "Vũng Tàu", "price": "", "cat": "sport",
+      "source": "https://daidoanket.vn/tphcm-to-chuc-chuoi-su-kien-don-nam-moi-khoi-song-binh-minh-2027.html",
+      "fr": {"title": "Coastal Sunrise Run à Vũng Tàu", "desc": "Course au lever du soleil sur 5, 10 ou 21 km le long de la mer, pour clore les fêtes du Nouvel An à Vũng Tàu. Environ 3 000 à 4 000 coureurs attendus : inscrivez-vous tôt et dormez sur place la veille."},
+      "en": {"title": "Coastal Sunrise Run in Vũng Tàu", "desc": "A sunrise race over 5, 10 or 21 km along the seafront, wrapping up Vũng Tàu's New Year festivities. Around 3,000–4,000 runners expected: register early and stay over the night before."},
+      "vi": {"title": "Coastal Sunrise Run ở Vũng Tàu", "desc": "Giải chạy lúc bình minh cự ly 5, 10 hoặc 21 km dọc bờ biển, khép lại chuỗi lễ hội năm mới ở Vũng Tàu. Dự kiến 3.000 đến 4.000 người tham gia: đăng ký sớm và ngủ lại từ tối hôm trước."}
+    },
+    {
+      "id": "2027-01-17-marathon-eximbank", "start": "2027-01-17", "time": "", "district": "1",
+      "place": "Départ parc du 30/4 / Start at 30/4 Park", "price": "", "cat": "sport",
+      "source": "https://vtcnews.vn/giai-marathon-tp-hcm-eximbank-se-chao-don-12-000-van-dong-vien-ar1053857.html",
+      "fr": {"title": "Marathon de HCMC Eximbank 2027", "desc": "Plus de 12 000 coureurs sur 42, 21 et 10 km, départ devant le palais de l'Indépendance. Retrait des dossards et expo les 15 et 16 janvier ; routes du centre fermées le dimanche matin."},
+      "en": {"title": "Ho Chi Minh City Marathon Eximbank 2027", "desc": "Over 12,000 runners on 42K, 21K and 10K courses, starting by Independence Palace. Bib pick-up and expo on 15–16 January; expect downtown road closures on Sunday morning."},
+      "vi": {"title": "Giải Marathon TP.HCM Eximbank 2027", "desc": "Hơn 12.000 vận động viên ở các cự ly 42, 21 và 10 km, xuất phát gần Dinh Độc Lập. Nhận bib và expo ngày 15 và 16/1; đường trung tâm cấm xe sáng Chủ nhật."}
+    }
+  ]
+}
