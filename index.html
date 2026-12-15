@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SaigonPlan · What to do in Saigon this weekend</title>
-<meta name="description" content="Que faire ce week-end à Saigon ? Sorties, événements, street food, rooftops et activités en famille à Hô Chi Minh-Ville, en français, anglais et vietnamien.">
+<meta name="description" content="Que faire ce week-end à Saigon ? Sorties, événements, street food, rooftops et activités en famille à Hô Chi Minh-Ville, en français et en anglais.">
 <meta property="og:title" content="SaigonPlan · What to do in Saigon this weekend">
 <meta property="og:site_name" content="SaigonPlan">
-<meta property="og:description" content="Les sorties et événements de la semaine à Hô Chi Minh-Ville, mis à jour chaque lundi et jeudi. FR · EN · VI.">
+<meta property="og:description" content="Les sorties et événements de la semaine à Hô Chi Minh-Ville, mis à jour chaque lundi et jeudi. FR · EN.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B8A6F'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,7 +158,6 @@ footer .wrap{display:grid;gap:8px}
     <div class="lang" role="group" aria-label="Language">
       <button id="btn-fr" type="button" data-lang="fr">FR</button>
       <button id="btn-en" type="button" data-lang="en">EN</button>
-      <button id="btn-vi" type="button" data-lang="vi">VI</button>
     </div>
   </div>
 </header>
@@ -272,38 +271,22 @@ const UI = {
     results:n=>n+" outing"+(n>1?"s":""), empty:"Nothing matches. Try another filter.",
     tip:"Tip", agendaTitle:"The year at a glance", agendaSub:"Big events that come back every year. Exact dates move, so check before you post.",
     foot1:"Price guide: Free · ₫ under 100,000 VND · ₫₫ 100,000 to 500,000 VND · ₫₫₫ over 500,000 VND.",
-    foot2:"“D1”, “D3”… refer to the former districts (quận). Since the July 2025 reform they were merged into wards (phường), but everyone still uses them."},
-  vi:{brand:"SaigonPlan",
-    heroTitle:"Cuối tuần này đi đâu chơi ở <mark>Sài Gòn</mark>?",
-    featured:"Nổi bật", freeTitle:"Miễn phí tuần này", withWho:"Đi với ai?", allTitle:"Tất cả địa điểm",
-    countLabel:n=>"sự kiện trong 31 ngày tới",
-    fbTitle:"Phố đi bộ Nguyễn Huệ", fbMeta:"Mỗi cuối tuần · Q.1", fbDesc:"Hòa nhạc, đài phun nước và dòng người buổi tối: trung tâm các sự kiện của thành phố.",
-    freeFb:"Phố đi bộ Nguyễn Huệ", freeFbMeta:"Buổi tối · Q.1",
-    heroLead:"Bảo tàng, ăn vặt đường phố, rooftop, dạo bờ sông, biểu diễn nghệ thuật và những chuyến đi trong ngày. Cẩm nang dành cho người nước ngoài và cả người Sài Gòn muốn khám phá thành phố.",
-    weekTitle:"Nổi bật tuần này", weekNote:"ví dụ",
-    weekLive:"đã cập nhật", monthTitle:"Tháng này ở Sài Gòn", updatedAt:d=>"Cập nhật ngày "+d,
-    evLoading:"Đang tải sự kiện…", evEmpty:"Sự kiện trong tháng sẽ hiện ở đây sau lần cập nhật tới (thứ Hai và thứ Năm).",
-    evOff:"Đăng nhập claude.ai để xem các sự kiện mới nhất.", source:"Nguồn", free:"Miễn phí",
-    who:"Đi với ai", what:"Làm gì", budget:"Chi phí", search:"Tìm kiếm (vd: cà phê, bảo tàng, Q.5)…",
-    results:n=>n+" địa điểm", empty:"Không có kết quả phù hợp. Hãy thử bộ lọc khác.",
-    tip:"Mẹo", agendaTitle:"Lịch sự kiện trong năm", agendaSub:"Những dịp lớn diễn ra hằng năm. Ngày cụ thể thay đổi theo từng năm, hãy kiểm tra trước khi đăng.",
-    foot1:"Mức giá tham khảo: Miễn phí · ₫ dưới 100.000 đ · ₫₫ 100.000 đến 500.000 đ · ₫₫₫ trên 500.000 đ.",
-    foot2:"“Q.1”, “Q.3”… là các quận cũ. Từ đợt sắp xếp tháng 7/2025, quận đã được sáp nhập thành phường, nhưng mọi người vẫn quen gọi như vậy."}
+    foot2:"“D1”, “D3”… refer to the former districts (quận). Since the July 2025 reform they were merged into wards (phường), but everyone still uses them."}
 };
-const WHO = {solo:{fr:"Seul",en:"Solo",vi:"Một mình"},friends:{fr:"Entre amis",en:"Friends",vi:"Cùng bạn bè"},family:{fr:"En famille",en:"Family",vi:"Gia đình"}};
+const WHO = {solo:{fr:"Seul",en:"Solo"},friends:{fr:"Entre amis",en:"Friends"},family:{fr:"En famille",en:"Family"}};
 const CATS = {
-  culture:{fr:"Culture & histoire",en:"Culture & history",vi:"Văn hóa & lịch sử"},
-  walk:{fr:"Balades",en:"Walks & outdoors",vi:"Dạo chơi"},
-  food:{fr:"Manger & café",en:"Food & coffee",vi:"Ăn uống & cà phê"},
-  night:{fr:"Soirées",en:"Nightlife",vi:"Về đêm"},
-  show:{fr:"Spectacles",en:"Shows",vi:"Biểu diễn"},
-  kids:{fr:"Pour les enfants",en:"For kids",vi:"Cho trẻ em"},
-  sport:{fr:"Sport",en:"Sport",vi:"Thể thao"},
-  trip:{fr:"Escapades",en:"Day trips",vi:"Đi trong ngày"}
+  culture:{fr:"Culture & histoire",en:"Culture & history"},
+  walk:{fr:"Balades",en:"Walks & outdoors"},
+  food:{fr:"Manger & café",en:"Food & coffee"},
+  night:{fr:"Soirées",en:"Nightlife"},
+  show:{fr:"Spectacles",en:"Shows"},
+  kids:{fr:"Pour les enfants",en:"For kids"},
+  sport:{fr:"Sport",en:"Sport"},
+  trip:{fr:"Escapades",en:"Day trips"}
 };
 const BUDGETS=["0","₫","₫₫","₫₫₫"];
-const FREE={fr:"Gratuit",en:"Free",vi:"Miễn phí"}, ALL={fr:"Tous",en:"All",vi:"Tất cả"};
-const LANGS=["fr","en","vi"];
+const FREE={fr:"Gratuit",en:"Free"}, ALL={fr:"Tous",en:"All"};
+const LANGS=["fr","en"];
 const budgetLabel=(b,l)=>b==="0"?FREE[l]:b;
 
 // d = district code; who = audiences; b = budget tier
@@ -418,78 +401,33 @@ const A = [
   fr:["Mangrove de Cần Giờ","Réserve de biosphère UNESCO, singes et forêt de palétuviers.","Les singes adorent les sacs : rien d'accessible."],
   en:["Cần Giờ mangroves","UNESCO biosphere reserve with monkeys and mangrove forest.","The monkeys love bags, keep yours closed."]}
 ];
-// Vietnamese: [title, description, tip], same order as A
-const VI_A = [
- ["Dinh Độc Lập","Dinh Tổng thống xây năm 1966, vẫn giữ nguyên nội thất thời đó, cùng hầm ngầm và phòng chỉ huy.","Đến lúc mở cửa (8h) để tránh các đoàn khách."],
- ["Bảo tàng Chứng tích Chiến tranh","Bảo tàng đông khách nhất thành phố. Nhiều hình ảnh mạnh, nên đi cùng trẻ lớn.","Dành khoảng 2 tiếng."],
- ["Bưu điện Thành phố & Nhà thờ Đức Bà","Bưu điện kiến trúc Pháp và nhà thờ gạch đỏ, cách nhau chỉ một phút đi bộ.","Ngay phía sau là Đường sách Nguyễn Văn Bình."],
- ["Chùa Ngọc Hoàng","Ngôi chùa Đạo giáo xây năm 1909, khói hương, tượng gỗ chạm khắc và hồ rùa.","Nên mặc trang phục kín đáo."],
- ["Chợ Lớn","Hội quán Thiên Hậu, chợ Bình Tây và các tiệm thuốc bắc.","Đi buổi sáng khi chợ đông vui nhất."],
- ["Nhà thờ Tân Định","Nhà thờ màu hồng được chụp ảnh nhiều nhất Sài Gòn.","Ánh sáng đẹp nhất vào cuối buổi chiều."],
- ["Bảo tàng Mỹ thuật","Ba tòa nhà thời Pháp màu vàng, trưng bày mỹ thuật Việt Nam xưa và nay, thường khá yên tĩnh.","Riêng cầu thang tòa nhà chính đã đáng ghé."],
- ["Phố đi bộ Nguyễn Huệ","Trung tâm các sự kiện của thành phố: hòa nhạc, đài phun nước, đông vui buổi tối. Nhiều lễ hội lớn diễn ra ở đây.","Cuối tuần sau 19h là vui nhất."],
- ["Đường sách Nguyễn Văn Bình","Con đường rợp bóng cây với nhà sách và quán cà phê, hợp cho một ngày Chủ nhật thong thả.","Một số cuối tuần có ra mắt sách và workshop."],
- ["Buýt đường sông Sài Gòn","Từ bến Bạch Đằng, ngắm thành phố từ mặt sông với giá bằng một ly cà phê.","Đi lúc hoàng hôn, ngồi bên phải khi đi."],
- ["Công viên Tao Đàn buổi sáng sớm","Thái cực quyền, cầu lông và quán cà phê chim nổi tiếng.","Trước 7h là lúc nhộn nhịp nhất."],
- ["Ngắm toàn cảnh từ Thủ Thiêm","Bên kia sông, bãi cỏ rộng và view Quận 1 lên đèn.","Đi bộ về Quận 1 qua cầu đi bộ."],
- ["Landmark 81 SkyView","Đài quan sát của tòa nhà cao nhất Việt Nam.","Đặt vé online thường rẻ hơn."],
- ["Phố ốc Vĩnh Khánh","Ốc và hải sản nướng trên ghế nhựa, tối nào cũng nhộn nhịp.","Chỉ tay để gọi món, rất dễ."],
- ["Hẻm Hồ Thị Kỷ","Ban ngày là chợ hoa, buổi tối là hẻm ăn vặt.","Thử bánh tráng nướng."],
- ["Chợ Bến Thành & khu ẩm thực","Ngôi chợ biểu tượng, gần đó có khu ẩm thực trong nhà để nếm đủ món.","Trả giá ở chợ, không trả giá ở khu ẩm thực."],
- ["Tour ẩm thực bằng xe máy","Hướng dẫn viên chở bạn đến những khu phố ít khách du lịch biết.","Rất hợp cho người mới đến."],
- ["Lớp học nấu món Việt","Đi chợ buổi sáng, rồi học nấu phở, chả giò và gỏi đu đủ.","Ý tưởng quà tặng hoặc buổi hẹn hò."],
- ["Chung cư cà phê 42 Nguyễn Huệ","Tòa nhà cũ với quán cà phê nhỏ ở mỗi tầng, nhìn xuống phố đi bộ.","Thang máy mất phí, thang bộ miễn phí."],
- ["Đi một vòng cà phê Việt","Cà phê sữa đá, cà phê muối, cà phê trứng, cà phê dừa: thành phố sống trên vỉa hè quán xá.","Cà phê muối đến từ Huế, uống là ghiền."],
- ["Quán bar rooftop","Ngắm thành phố và thưởng thức cocktail: Sài Gòn là một trong những thủ phủ rooftop của châu Á.","Không mặc quần đùi, không đi dép tông."],
- ["Phố đi bộ Bùi Viện","Phố bar với đèn neon và nhạc lớn đến khuya.","Giữ điện thoại trong túi."],
- ["Jazz và nhạc sống","Câu lạc bộ jazz và quán acoustic với ban nhạc địa phương mỗi tối.","Đặt chỗ trước vào thứ Sáu và thứ Bảy."],
- ["Xem show tại Nhà hát Thành phố","Xiếc tre đương đại (như AO Show) trong nhà hát xây năm 1900.","Không có lời thoại, cả gia đình đều xem được."],
- ["Múa rối nước","Môn nghệ thuật ra đời từ ruộng lúa miền Bắc, có nhạc dân tộc biểu diễn trực tiếp.","45 phút, rất hợp với trẻ nhỏ."],
- ["Thảo Cầm Viên","Một trong những vườn thú lâu đời nhất thế giới (1864), cây cổ thụ và chỗ picnic.","Đi buổi sáng trước khi trời nóng."],
- ["Công viên Đầm Sen","Công viên giải trí và công viên nước ngay trong thành phố.","Tránh ngày lễ vì rất đông."],
- ["Khu du lịch Suối Tiên","Công viên chủ đề Phật giáo độc đáo, có cả biển nhân tạo.","Đi Metro số 1 rất tiện."],
- ["Xem V.League ở sân Thống Nhất","Không khí bóng đá Việt với trống và cổ động viên cuồng nhiệt.","Mua vé tại quầy trong ngày thi đấu."],
- ["Pickleball","Môn thể thao đang bùng nổ ở Việt Nam. Sân ở khắp nơi, nhiều nhóm chào đón người mới.","Cách tuyệt vời để làm quen bạn mới."],
- ["Chạy bộ ven sông","Các câu lạc bộ chạy miễn phí buổi sáng dọc Bạch Đằng và Thủ Thiêm.","Xuất phát khoảng 5h30 cho mát."],
- ["Địa đạo Củ Chi","Hệ thống địa đạo thời chiến, cách trung tâm khoảng 1 tiếng 30 phút.","Bến Đình đông khách hơn, Bến Dược giữ nét nguyên sơ hơn."],
- ["Miền Tây sông nước","Chợ nổi, vườn trái cây và xuồng ba lá ở Mỹ Tho, Bến Tre hoặc Cần Thơ.","Chợ nổi họp từ sáng sớm."],
- ["Rừng ngập mặn Cần Giờ","Khu dự trữ sinh quyển UNESCO với đàn khỉ và rừng đước.","Khỉ rất thích túi xách, hãy giữ chặt."]
-];
-A.forEach((a,i)=>{ if(VI_A[i]) a.vi=VI_A[i]; });
 
 const DIST = {fr:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Mékong","CG":"Cần Giờ","*":"Partout"},
-              en:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Mekong","CG":"Cần Giờ","*":"Citywide"},
-              vi:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Miền Tây","CG":"Cần Giờ","*":"Toàn thành phố"}};
+              en:{"TĐ":"Thủ Đức","BT":"Bình Thạnh","CC":"Củ Chi","MK":"Mekong","CG":"Cần Giờ","*":"Citywide"}};
 const distLabel=(d,l)=>/^\d+$/.test(d)?(l==="en"?"D"+d:"Q."+d):DIST[l][d];
 
 const WEEK = [
-  {d:"SAM\nSAT\nT7",fr:["Rue piétonne Nguyễn Huệ","Concerts et animations du week-end, Q.1"],en:["Nguyễn Huệ Walking Street","Weekend concerts and events, D1"],vi:["Phố đi bộ Nguyễn Huệ","Hòa nhạc và hoạt động cuối tuần, Q.1"]},
-  {d:"FIN\nNOV\nCUỐI T11",fr:["Illuminations de Noël","Les rues du Q.1 et la cathédrale s'illuminent"],en:["Christmas lights","D1 streets and the cathedral light up"],vi:["Đèn trang trí Giáng sinh","Đường phố Q.1 và nhà thờ lên đèn"]},
-  {d:"DÉC\nDEC\nT12",fr:["Marathon de HCMC","Inscriptions et parcours dans le centre (à vérifier)"],en:["HCMC Marathon","Sign-ups and city-centre route (to confirm)"],vi:["Marathon TP.HCM","Đăng ký và lộ trình trung tâm (cần xác nhận)"]}
+  {d:"SAM\nSAT\nT7",fr:["Rue piétonne Nguyễn Huệ","Concerts et animations du week-end, Q.1"],en:["Nguyễn Huệ Walking Street","Weekend concerts and events, D1"]},
+  {d:"FIN\nNOV\nCUỐI T11",fr:["Illuminations de Noël","Les rues du Q.1 et la cathédrale s'illuminent"],en:["Christmas lights","D1 streets and the cathedral light up"]},
+  {d:"DÉC\nDEC\nT12",fr:["Marathon de HCMC","Inscriptions et parcours dans le centre (à vérifier)"],en:["HCMC Marathon","Sign-ups and city-centre route (to confirm)"]}
 ];
 const MONTHS = [
   {fr:["Janvier – février","Rue des fleurs du Têt sur Nguyễn Huệ","Rue des livres du Têt","Feux d'artifice du Nouvel An lunaire"],
-   en:["January – February","Tết flower street on Nguyễn Huệ","Tết book street","Lunar New Year fireworks"],
-   vi:["Tháng 1 – tháng 2","Đường hoa Nguyễn Huệ dịp Tết","Đường sách Tết","Bắn pháo hoa đón Tết Nguyên đán"]},
+   en:["January – February","Tết flower street on Nguyễn Huệ","Tết book street","Lunar New Year fireworks"]},
   {fr:["Mars","Festival de l'Áo Dài","Festival de la rivière Saigon (certaines années)"],
-   en:["March","Áo Dài Festival","Saigon River Festival (some years)"],
-   vi:["Tháng 3","Lễ hội Áo dài","Lễ hội Sông nước TP.HCM (một số năm)"]},
+   en:["March","Áo Dài Festival","Saigon River Festival (some years)"]},
   {fr:["Avril – mai","30 avril : Jour de la Réunification, défilés et feux d'artifice","1er mai : Fête du travail, long week-end"],
-   en:["April – May","30 April: Reunification Day, parades and fireworks","1 May: Labour Day long weekend"],
-   vi:["Tháng 4 – tháng 5","30/4: Ngày Thống nhất, diễu hành và pháo hoa","1/5: Quốc tế Lao động, kỳ nghỉ dài"]},
+   en:["April – May","30 April: Reunification Day, parades and fireworks","1 May: Labour Day long weekend"]},
   {fr:["Juin – juillet","Fête des fruits du Sud au parc Suối Tiên","Saison des pluies : musées et cafés"],
-   en:["June – July","Southern Fruit Festival at Suối Tiên","Rainy season: museums and cafés"],
-   vi:["Tháng 6 – tháng 7","Lễ hội Trái cây Nam Bộ ở Suối Tiên","Mùa mưa: bảo tàng và quán cà phê"]},
+   en:["June – July","Southern Fruit Festival at Suối Tiên","Rainy season: museums and cafés"]},
   {fr:["Août – septembre","2 septembre : Fête nationale et feux d'artifice","Mi-automne : rue des lanternes Lương Nhữ Học (Q.5)"],
-   en:["August – September","2 September: National Day and fireworks","Mid-Autumn: lantern street Lương Nhữ Học (D5)"],
-   vi:["Tháng 8 – tháng 9","2/9: Quốc khánh và pháo hoa","Trung thu: phố lồng đèn Lương Nhữ Học (Q.5)"]},
+   en:["August – September","2 September: National Day and fireworks","Mid-Autumn: lantern street Lương Nhữ Học (D5)"]},
   {fr:["Octobre – décembre","Grands événements sportifs (ex. ouverture des Jeux nationaux)","Noël à la cathédrale et sur Bùi Viện","31 décembre : compte à rebours et feux d'artifice"],
-   en:["October – December","Major sports events (e.g. National Games opening)","Christmas at the cathedral and on Bùi Viện","31 December: countdown and fireworks"],
-   vi:["Tháng 10 – tháng 12","Sự kiện thể thao lớn (vd: khai mạc Đại hội Thể thao toàn quốc)","Giáng sinh ở nhà thờ Đức Bà và phố Bùi Viện","31/12: đếm ngược và bắn pháo hoa"]}
+   en:["October – December","Major sports events (e.g. National Games opening)","Christmas at the cathedral and on Bùi Viện","31 December: countdown and fireworks"]}
 ];
 
 let lang="fr", who="all", cat="all", budget="all", q="";
-{ const nav=(navigator.language||"").slice(0,2).toLowerCase(); lang=LANGS.includes(nav)?nav:"en"; }
+{ const nav=(navigator.language||"").slice(0,2).toLowerCase(); lang=nav==="fr"?"fr":"en"; }
 try{ const s=localStorage.getItem("saigonplan-lang"); if(LANGS.includes(s)) lang=s; }catch(e){}
 
 const $=s=>document.querySelector(s);
@@ -541,8 +479,8 @@ let EVENTS=null, META=null, evState="loading"; // loading | ready | off
 const iso=d=>d.toISOString().slice(0,10);
 function todayHCM(){return new Date(Date.now()+7*3600e3).toISOString().slice(0,10)} // UTC+7
 function addDays(s,n){const d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return iso(d)}
-const MON={fr:["janv","févr","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],vi:["Th1","Th2","Th3","Th4","Th5","Th6","Th7","Th8","Th9","Th10","Th11","Th12"]};
-const WD={fr:["dim","lun","mar","mer","jeu","ven","sam"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],vi:["CN","T2","T3","T4","T5","T6","T7"]};
+const MON={fr:["janv","févr","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"],en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
+const WD={fr:["dim","lun","mar","mer","jeu","ven","sam"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
 function dayBox(s){const d=new Date(s+"T00:00:00Z");return {wd:WD[lang][d.getUTCDay()],day:d.getUTCDate(),mon:MON[lang][d.getUTCMonth()]}}
 function fmtDate(s){const b=dayBox(s);return b.day+" "+b.mon}
 function safeUrl(u){return typeof u==="string"&&/^https:\/\//.test(u)?u:null}
