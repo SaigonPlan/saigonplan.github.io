@@ -193,6 +193,8 @@ footer a{color:var(--green-fg)}
 .ev.ongoing .day{background:var(--cream-2)}
 .month-now .ev-empty{background:rgba(255,255,255,.1);color:var(--green-fg)}
 .ev-more-row{display:flex;justify-content:center;margin-top:30px}
+.disclaimer{margin:26px auto 0;max-width:62ch;text-align:center;font-size:.8rem;font-style:italic;opacity:.75}
+.disclaimer.dark{margin-top:48px;color:var(--muted);opacity:1}
 .ev-more{border:0;background:var(--sun);color:var(--sun-ink);font-weight:700;padding:15px 30px;border-radius:2px;font-size:.95rem}
 .ev-more:hover{filter:brightness(1.05)}
 
@@ -352,6 +354,7 @@ section.agenda .sub{color:rgba(255,255,255,.82)}
     </div>
     <div class="events" id="events"></div>
     <div class="ev-more-row"><button type="button" class="ev-more" id="ev-more" aria-controls="events" hidden></button></div>
+    <p class="disclaimer" data-i18n="disclaimer"></p>
   </div>
 </section>
 
@@ -373,7 +376,7 @@ section.agenda .sub{color:rgba(255,255,255,.82)}
 </div>
 
 <main>
-  <div class="wrap"><div class="groups" id="grid"></div></div>
+  <div class="wrap"><div class="groups" id="grid"></div><p class="disclaimer dark" data-i18n="disclaimer"></p></div>
 </main>
 </div>
 
@@ -428,14 +431,14 @@ section.agenda .sub{color:rgba(255,255,255,.82)}
 <script>
 const UI = {
   fr:{brand:"SaigonPlan",
-    aboutText:"SaigonPlan, c'est le guide des sorties à Hô Chi Minh-Ville : une sélection pour tous ceux qui veulent profiter de la ville. Chaque lundi et jeudi, on choisit les événements, les bonnes adresses et les idées du week-end, seul, entre amis ou en famille, en français et en anglais.",
+    aboutText:"SaigonPlan, c'est le guide des sorties à Hô Chi Minh-Ville : une sélection pour tous ceux qui veulent profiter de la ville. Chaque lundi et jeudi, on rassemble les événements, les adresses et les idées du week-end, seul, entre amis ou en famille, en français et en anglais.",
     fExplore:"Explorer", fJoin:"Participer", fGood:"Bon à savoir", fSubmit:"Proposer un événement", fContact:"Nous écrire",
     fMade:"Fait avec ♥ à Saigon", fLegal:"Mentions légales", fTop:"Haut de page ↑",
     submitSubject:"Proposition d'événement", submitBody:"Nom de l'événement :\nDate et heure :\nLieu (adresse) :\nPrix :\nLien (site, Facebook, billetterie) :\nQuelques mots :\n",
     navWeek:"Cette semaine", navIdeas:"Envies", navAll:"Toutes les sorties", navAgenda:"Agenda",
     cta:"Voir les sorties", cta2:"Ce week-end", heroEyebrow:"Hô Chi Minh-Ville · le guide des sorties",
-    weekEyebrow:"Mis à jour lundi et jeudi", weekSub:"Les événements à ne pas manquer, pour tous ceux qui veulent profiter de Saigon.",
-    ideasEyebrow:"Envie de quoi ?", ideasTitle:"Choisissez votre ambiance", ideasSub:"Culture, street food, soirées ou sorties en famille : 34 idées testées et triées.",
+    weekEyebrow:"Mis à jour lundi et jeudi", weekSub:"Les prochains événements, pour tous ceux qui veulent profiter de Saigon.",
+    ideasEyebrow:"Envie de quoi ?", ideasTitle:"Choisissez votre ambiance", ideasSub:"Culture, street food, soirées ou sorties en famille : 34 idées repérées et triées par envie.",
     credits:'Photos : <a href="https://unsplash.com/fr/s/photos/saigon" target="_blank" rel="noopener">Unsplash</a>',
     heroTitle:"Que faire ce week-end à <mark>Saigon</mark> ?",
     featured:"À la une", freeTitle:"Gratuit cette semaine", withWho:"Avec qui ?", allTitle:"Toutes les sorties",
@@ -446,21 +449,21 @@ const UI = {
     weekTitle:"Cette semaine à Saigon", weekNote:"exemple",
     weekLive:"mis à jour", monthTitle:"Ce mois-ci à Saigon", updatedAt:d=>"Mis à jour le "+d,
     evLoading:"Chargement des événements…", evMore:n=>"Voir les "+n+" autres événements", evLess:"Voir moins", until:"jusqu'au", now:"En cours", evEmpty:"Les événements du mois apparaîtront ici après la prochaine mise à jour (lundi et jeudi).",
-    evOff:"Connectez-vous à claude.ai pour voir les événements à jour.", source:"Source", free:"Gratuit",
+    evOff:"Les événements n'ont pas pu être chargés. Réessayez plus tard.", source:"Source", free:"Gratuit",
     who:"Avec qui", what:"Quoi", budget:"Budget", search:"Rechercher (ex. café, musée, Q.5)…",
     results:n=>n+" sortie"+(n>1?"s":""), empty:"Aucune sortie ne correspond. Essayez un autre filtre.",
-    tip:"Astuce", pick:"Coup de cœur", seeAll:n=>"Voir les "+n, agendaTitle:"L'agenda de l'année", agendaSub:"Les grands rendez-vous qui reviennent chaque année. Les dates exactes changent : vérifiez avant de publier.",
+    disclaimer:"Infos reprises des organisateurs et de sources publiques. Horaires, prix et programmes peuvent changer : vérifiez avant de vous déplacer.", tip:"Astuce", pick:"À découvrir", seeAll:n=>"Voir les "+n, agendaTitle:"L'agenda de l'année", agendaSub:"Les grands rendez-vous qui reviennent chaque année. Les dates exactes changent chaque année : vérifiez auprès des organisateurs.",
     foot1:"Prix indicatifs : Gratuit · ₫ moins de 100 000 VND · ₫₫ 100 000 à 500 000 VND · ₫₫₫ plus de 500 000 VND.",
     foot2:"« Q.1 », « Q.3 »… désignent les anciens districts (quận). Depuis la réforme de juillet 2025 ils ont été fusionnés en quartiers (phường), mais tout le monde les utilise encore."},
   en:{brand:"SaigonPlan",
-    aboutText:"SaigonPlan is the going-out guide to Ho Chi Minh City: a selection for everyone who wants to make the most of the city. Every Monday and Thursday we pick the events, the good spots and the weekend ideas, solo, with friends or with family, in English and French.",
+    aboutText:"SaigonPlan is the going-out guide to Ho Chi Minh City: a selection for everyone who wants to make the most of the city. Every Monday and Thursday we gather the events, places and weekend ideas, solo, with friends or with family, in English and French.",
     fExplore:"Explore", fJoin:"Get involved", fGood:"Good to know", fSubmit:"Submit an event", fContact:"Contact us",
     fMade:"Made with ♥ in Saigon", fLegal:"Legal notice", fTop:"Back to top ↑",
     submitSubject:"Event submission", submitBody:"Event name:\nDate and time:\nVenue (address):\nPrice:\nLink (website, Facebook, tickets):\nA few words:\n",
     navWeek:"This week", navIdeas:"Ideas", navAll:"All outings", navAgenda:"Calendar",
     cta:"See all outings", cta2:"This weekend", heroEyebrow:"Ho Chi Minh City · your going-out guide",
-    weekEyebrow:"Updated every Monday & Thursday", weekSub:"The events not to miss, for everyone who wants to make the most of Saigon.",
-    ideasEyebrow:"In the mood for…", ideasTitle:"Pick your vibe", ideasSub:"Culture, street food, nights out or family days: 34 tried-and-sorted ideas.",
+    weekEyebrow:"Updated every Monday & Thursday", weekSub:"Upcoming events, for everyone who wants to make the most of Saigon.",
+    ideasEyebrow:"In the mood for…", ideasTitle:"Pick your vibe", ideasSub:"Culture, street food, nights out or family days: 34 ideas, sorted by mood.",
     credits:'Photos: <a href="https://unsplash.com/s/photos/saigon" target="_blank" rel="noopener">Unsplash</a>',
     heroTitle:"What to do this weekend in <mark>Saigon</mark>?",
     featured:"Featured", freeTitle:"Free this week", withWho:"Who with?", allTitle:"All outings",
@@ -471,10 +474,10 @@ const UI = {
     weekTitle:"This week", weekNote:"example",
     weekLive:"updated", monthTitle:"This month in Saigon", updatedAt:d=>"Updated "+d,
     evLoading:"Loading events…", evMore:n=>"Show "+n+" more events", evLess:"Show less", until:"until", now:"On now", evEmpty:"This month's events will show here after the next update (Monday and Thursday).",
-    evOff:"Sign in to claude.ai to see the latest events.", source:"Source", free:"Free",
+    evOff:"Events could not be loaded. Please try again later.", source:"Source", free:"Free",
     who:"With", what:"What", budget:"Budget", search:"Search (e.g. coffee, museum, D5)…",
     results:n=>n+" outing"+(n>1?"s":""), empty:"Nothing matches. Try another filter.",
-    tip:"Tip", pick:"Our pick", seeAll:n=>"See all "+n, agendaTitle:"The year at a glance", agendaSub:"Big events that come back every year. Exact dates move, so check before you post.",
+    disclaimer:"Information taken from organisers and public sources. Times, prices and programmes can change: check before you go.", tip:"Tip", pick:"Worth a look", seeAll:n=>"See all "+n, agendaTitle:"The year at a glance", agendaSub:"Big events that come back every year. Exact dates change each year: check with the organisers.",
     foot1:"Price guide: Free · ₫ under 100,000 VND · ₫₫ 100,000 to 500,000 VND · ₫₫₫ over 500,000 VND.",
     foot2:"“D1”, “D3”… refer to the former districts (quận). Since the July 2025 reform they were merged into wards (phường), but everyone still uses them."}
 };
@@ -500,8 +503,8 @@ const A = [
   fr:["Palais de l'Indépendance","Le palais présidentiel de 1966, resté figé dans son décor d'époque, avec bunkers et salle de crise.","Arrivez à l'ouverture (8h) pour éviter les groupes."],
   en:["Independence Palace","The 1966 presidential palace, frozen in its era décor, with bunkers and war rooms.","Arrive at opening (8am) to beat the tour groups."]},
  {c:"culture",d:"3",who:["solo","friends"],b:"₫",
-  fr:["Musée des vestiges de la guerre","Le musée le plus visité de la ville. Fort et parfois dur, à prévoir avec des enfants plus grands.","Comptez 2 heures."],
-  en:["War Remnants Museum","The most visited museum in the city. Powerful and at times graphic, best with older kids.","Plan about 2 hours."]},
+  fr:["Musée des vestiges de la guerre","L'un des musées les plus visités de la ville. Fort et parfois dur, à prévoir avec des enfants plus grands.","Comptez 2 heures."],
+  en:["War Remnants Museum","One of the most visited museums in the city. Powerful and at times graphic, best with older kids.","Plan about 2 hours."]},
  {c:"culture",d:"1",who:["solo","friends","family"],b:"0",
   fr:["Poste centrale & cathédrale Notre-Dame","La poste de style colonial et la cathédrale en briques rouges, à deux pas l'une de l'autre.","Juste derrière, la rue des livres Nguyễn Văn Bình."],
   en:["Central Post Office & Notre-Dame","The colonial-era post office and the red-brick cathedral, a minute apart.","Book Street Nguyễn Văn Bình is right behind."]},
@@ -512,8 +515,8 @@ const A = [
   fr:["Cholon, le quartier chinois","Temple Thiên Hậu, marché Bình Tây et boutiques de médecine traditionnelle.","Le matin, quand le marché est le plus animé."],
   en:["Cholon, Chinatown","Thiên Hậu Temple, Bình Tây Market and traditional medicine shops.","Go in the morning when the market is busiest."]},
  {c:"culture",d:"3",who:["solo","friends"],b:"0",
-  fr:["Église rose de Tân Định","L'église rose bonbon la plus photographiée de Saigon.","Belle lumière en fin d'après-midi."],
-  en:["Tân Định Pink Church","Saigon's most photographed candy-pink church.","Best light in late afternoon."]},
+  fr:["Église rose de Tân Định","Une église rose bonbon, l'une des plus photographiées de Saigon.","Belle lumière en fin d'après-midi."],
+  en:["Tân Định Pink Church","A candy-pink church, one of the most photographed in Saigon.","Best light in late afternoon."]},
  {c:"culture",d:"1",who:["solo","friends","family"],b:"₫",
   fr:["Musée des Beaux-Arts","Trois bâtiments coloniaux jaunes, art vietnamien ancien et contemporain, souvent calme.","Le bâtiment principal vaut la visite pour son escalier."],
   en:["Fine Arts Museum","Three yellow colonial buildings with old and modern Vietnamese art, usually quiet.","The main building's staircase alone is worth it."]},
@@ -522,8 +525,8 @@ const A = [
   fr:["Rue piétonne Nguyễn Huệ","Le cœur des événements : concerts, fontaine, foule du soir. Beaucoup de fêtes nationales s'y déroulent.","Le week-end après 19h pour l'ambiance."],
   en:["Nguyễn Huệ Walking Street","The heart of city events: concerts, fountain, evening crowds. Many national celebrations happen here.","Weekends after 7pm for the atmosphere."]},
  {c:"walk",d:"1",who:["solo","family"],b:"0",
-  fr:["Rue des livres Nguyễn Văn Bình","Une rue ombragée de librairies et de cafés, parfaite pour un dimanche lent.","Lancements de livres et ateliers certains week-ends."],
-  en:["Book Street Nguyễn Văn Bình","A shady street of bookshops and cafés, perfect for a slow Sunday.","Book launches and workshops some weekends."]},
+  fr:["Rue des livres Nguyễn Văn Bình","Une rue ombragée de librairies et de cafés, idéale pour un dimanche tranquille.","Lancements de livres et ateliers certains week-ends."],
+  en:["Book Street Nguyễn Văn Bình","A shady street of bookshops and cafés, nice for a quiet Sunday.","Book launches and workshops some weekends."]},
  {c:"walk",d:"1",who:["solo","friends","family"],b:"₫",
   fr:["Bateau-bus sur la rivière Saigon","Depuis l'embarcadère Bạch Đằng, la ville vue de l'eau pour le prix d'un café.","Au coucher du soleil, côté droit du bateau à l'aller."],
   en:["Saigon River bus","From Bạch Đằng pier, see the city from the water for the price of a coffee.","Go at sunset and sit on the right side outbound."]},
@@ -538,7 +541,7 @@ const A = [
   en:["Landmark 81 SkyView","Observation deck of Vietnam's tallest tower.","Book online, usually cheaper."]},
 
  {c:"food",d:"4",who:["friends"],b:"₫",
-  fr:["Rue des escargots Vĩnh Khánh","Fruits de mer et escargots grillés sur des tabourets en plastique, ambiance garantie.","Montrez du doigt, ça marche très bien."],
+  fr:["Rue des escargots Vĩnh Khánh","Fruits de mer et escargots grillés sur des tabourets en plastique, ambiance animée le soir.","Montrez du doigt, ça marche très bien."],
   en:["Vĩnh Khánh snail street","Grilled snails and seafood on plastic stools, buzzing every night.","Point and order, it works fine."]},
  {c:"food",d:"10",who:["solo","friends"],b:"₫",
   fr:["Ruelle Hồ Thị Kỷ","Marché aux fleurs le jour, ruelle de street food le soir.","Essayez le bánh tráng nướng (« pizza vietnamienne »)."],
@@ -547,8 +550,8 @@ const A = [
   fr:["Marché Bến Thành & food court","Le marché emblématique, et à côté un food court couvert pour goûter de tout.","Négociez au marché, pas au food court."],
   en:["Bến Thành Market & food hall","The iconic market, with an indoor food hall nearby to taste a bit of everything.","Bargain in the market, not the food hall."]},
  {c:"food",d:"1",who:["friends","solo"],b:"₫₫",
-  fr:["Street food tour à moto","Un guide vous emmène derrière une moto dans les quartiers où les touristes ne vont pas.","Génial pour les nouveaux arrivants."],
-  en:["Motorbike street-food tour","A guide takes you on the back of a bike into neighbourhoods tourists never see.","Great for newcomers."]},
+  fr:["Street food tour à moto","Un guide vous emmène derrière une moto dans des quartiers moins touristiques.","Une façon de découvrir la ville quand on vient d'arriver."],
+  en:["Motorbike street-food tour","A guide takes you on the back of a bike into less touristy neighbourhoods.","A way to discover the city when you have just arrived."]},
  {c:"food",d:"1",who:["friends","family"],b:"₫₫",
   fr:["Cours de cuisine vietnamienne","Marché le matin, puis phở, nems et salade de papaye en atelier.","Une bonne idée de cadeau ou de sortie en couple."],
   en:["Vietnamese cooking class","Market visit in the morning, then phở, spring rolls and papaya salad.","A good gift or date idea."]},
@@ -570,8 +573,8 @@ const A = [
   en:["Jazz & live music","Jazz clubs and acoustic bars with local bands every night.","Book on Fridays and Saturdays."]},
 
  {c:"show",d:"1",who:["solo","friends","family"],b:"₫₫₫",
-  fr:["Spectacle à l'Opéra de Saigon","Cirque contemporain et bambou (type AO Show) dans le bel opéra de 1900.","Sans paroles, parfait pour toute la famille."],
-  en:["Show at the Saigon Opera House","Contemporary bamboo circus (like the AO Show) in the 1900 opera house.","No dialogue, great for the whole family."]},
+  fr:["Spectacle à l'Opéra de Saigon","Cirque contemporain et bambou (type AO Show) dans le bel opéra de 1900.","Sans paroles, adapté à toute la famille."],
+  en:["Show at the Saigon Opera House","Contemporary bamboo circus (like the AO Show) in the 1900 opera house.","No dialogue, suitable for the whole family."]},
  {c:"show",d:"3",who:["family","friends"],b:"₫₫",
   fr:["Marionnettes sur l'eau","Un art né dans les rizières du nord, avec musique traditionnelle en live.","45 minutes, idéal avec des enfants."],
   en:["Water puppet show","An art born in northern rice paddies, with live traditional music.","45 minutes, ideal with kids."]},
@@ -590,8 +593,8 @@ const A = [
   fr:["Match de V.League au stade Thống Nhất","Ambiance de foot vietnamienne, tambours et fumigènes.","Billets au guichet le jour même."],
   en:["V.League match at Thống Nhất Stadium","Vietnamese football atmosphere, drums and flares.","Tickets at the gate on match day."]},
  {c:"sport",d:"*",who:["solo","friends","family"],b:"₫",
-  fr:["Pickleball","Le sport qui explose au Vietnam. Terrains partout, groupes ouverts aux débutants.","Super pour rencontrer du monde en arrivant."],
-  en:["Pickleball","The sport taking over Vietnam. Courts everywhere, beginner-friendly groups.","A great way to meet people when you arrive."]},
+  fr:["Pickleball","Le sport qui explose au Vietnam. Terrains partout, groupes ouverts aux débutants.","Les groupes permettent de rencontrer du monde en arrivant."],
+  en:["Pickleball","The sport taking over Vietnam. Courts everywhere, beginner-friendly groups.","A popular way to meet people when you arrive."]},
  {c:"sport",d:"1",who:["solo","friends"],b:"0",
   fr:["Running au bord de la rivière","Clubs de course gratuits le matin, quais de Bạch Đằng et Thủ Thiêm.","Départ vers 5h30 pour avoir de l'air frais."],
   en:["Riverside running","Free morning run clubs along Bạch Đằng and Thủ Thiêm.","Start around 5:30am for cooler air."]},
