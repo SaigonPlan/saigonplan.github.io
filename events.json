@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-17",
   "events": [
     {
       "id": "2026-07-01-ao-show",
@@ -13,11 +13,11 @@
       "source": "https://www.hostelworld.com/events/e/6a51b89236228b8c47ccd7a2/ao-show/",
       "fr": {
         "title": "AO Show à l'Opéra",
-        "desc": "Cirque en bambou et musique live inspirés de la vie du Sud : un classique pour une première visite, même sans parler vietnamien. Séances jusqu'au 31 décembre, en général à 18h, plus 20h30 les 2, 9, 16, 25 et 31 décembre ; à vérifier à la réservation."
+        "desc": "Cirque en bambou et musique live inspirés de la vie des villages du Sud, sans besoin de parler vietnamien. Séances jusqu'au 31 décembre, en général à 18h, plus 20h30 les 2, 9, 16, 25 et 31 décembre selon l'organisateur ; à vérifier à la réservation."
       },
       "en": {
         "title": "AO Show at the Opera House",
-        "desc": "Bamboo acrobatics and live music inspired by southern village life, no Vietnamese needed. Shows run up to New Year's Eve: usually 6 pm, plus 8:30 pm on 2, 9, 16, 25 and 31 December; check when booking."
+        "desc": "Bamboo acrobatics and live music inspired by southern village life, no Vietnamese needed. Shows run up to New Year's Eve: usually 6 pm, plus 8:30 pm on 2, 9, 16, 25 and 31 December according to the organiser; check when booking."
       }
     },
     {
@@ -51,11 +51,49 @@
       "source": "https://www.sggp.org.vn/khai-mac-chuoi-chuong-trinh-tan-my-dieu-ky-post885336.html",
       "fr": {
         "title": "« Tân Mỹ diệu kỳ » à Phú Mỹ Hưng",
-        "desc": "Deux mois de fête jusqu'au Têt : stands de cuisine vietnamienne et étrangère, artisanat de villages de métier, jeux traditionnels et ateliers. Une sortie facile en famille le soir, au cœur de Phú Mỹ Hưng."
+        "desc": "Deux mois de fête jusqu'au Têt : stands de cuisine vietnamienne et étrangère, artisanat de villages de métier, jeux traditionnels et ateliers, annoncés pour tous les âges. Sur la place Tân Mỹ, au cœur de Phú Mỹ Hưng."
       },
       "en": {
         "title": "\"Tân Mỹ Wonders\" in Phú Mỹ Hưng",
-        "desc": "A two-month festive programme running up to Tết: Vietnamese and international food stalls, craft-village makers, folk games and hands-on workshops. An easy family evening out in Phú Mỹ Hưng."
+        "desc": "A two-month festive programme running up to Tết: Vietnamese and international food stalls, craft-village makers, folk games and hands-on workshops, billed for all ages. On Tân Mỹ Square in Phú Mỹ Hưng."
+      }
+    },
+    {
+      "id": "2026-12-08-eglises-illuminees-noel",
+      "start": "2026-12-08",
+      "end": "2026-12-25",
+      "time": "",
+      "district": "1",
+      "place": "Cathédrale Notre-Dame et église Mạc Ty Nho / Notre-Dame Cathedral & Mạc Ty Nho Church",
+      "price": "0",
+      "cat": "walk",
+      "source": "https://tienphong.vn/tphcm-nha-tho-duc-ba-len-den-noel-tu-toi-812-he-lo-dien-mao-lung-linh-post1899239.tpo",
+      "fr": {
+        "title": "Églises illuminées pour Noël",
+        "desc": "La cathédrale Notre-Dame (Nhà thờ Đức Bà) est habillée de plus de 1 000 km de guirlandes LED depuis le 8 décembre, et l'église Mạc Ty Nho, rue Nguyễn Thị Minh Khai, a installé un grand sapin tournant dans un décor rose. Balade gratuite le soir ; il y a foule le week-end."
+      },
+      "en": {
+        "title": "Churches lit up for Christmas",
+        "desc": "Notre-Dame Cathedral (Nhà thờ Đức Bà) has been wrapped in over 1,000 km of LED lights since 8 December, and Mạc Ty Nho church on Nguyễn Thị Minh Khai Street has a giant rotating tree in a pink setting. A free evening stroll; expect crowds at weekends."
+      }
+    },
+    {
+      "id": "2026-12-16-van-xuan-awards-nguyen-hue",
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "time": "",
+      "district": "1",
+      "place": "Rue piétonne Nguyễn Huệ / Nguyễn Huệ Walking Street",
+      "price": "",
+      "cat": "culture",
+      "source": "https://advertisingvietnam.com/article/van-xuan-awards-2026-co-gi-tai-chuoi-su-kien-van-hoa-sang-tao-o-pho-di-bo-nguyen-hue",
+      "fr": {
+        "title": "Vạn Xuân Awards : expo créative sur Nguyễn Huệ",
+        "desc": "Cinq jours d'exposition sur les industries culturelles et la publicité créative vietnamienne, en plein air sur la rue piétonne. Gala de remise des prix annoncé le 18 décembre avec Hồ Ngọc Hà, HIEUTHUHAI, Hoàng Thùy Linh et MONO ; conditions d'accès à vérifier."
+      },
+      "en": {
+        "title": "Vạn Xuân Awards: creative expo on Nguyễn Huệ",
+        "desc": "A five-day open-air exhibition on Vietnam's cultural industries and creative advertising, right on the walking street. An awards gala is announced for 18 December with Hồ Ngọc Hà, HIEUTHUHAI, Hoàng Thùy Linh and MONO; check how to attend."
       }
     },
     {
@@ -70,11 +108,11 @@
       "source": "https://vir.com.vn/orchestars-to-hold-a-tale-of-two-christmases-2026-symphonic-concert-167000.html",
       "fr": {
         "title": "« A Tale of Two Christmases » par OrcheStars",
-        "desc": "Concert symphonique de Noël avec orchestre de chambre et chœur d'enfants, quatre représentations sur deux jours. Un joli moment en famille ; horaires et billets sur les réseaux d'OrcheStars."
+        "desc": "Concert symphonique de Noël avec orchestre de chambre et chœur d'enfants, quatre représentations sur deux jours. Horaires et billets sur les réseaux d'OrcheStars."
       },
       "en": {
         "title": "OrcheStars: \"A Tale of Two Christmases\"",
-        "desc": "A symphonic Christmas concert with a chamber orchestra and children's choir, four performances over the weekend. A lovely family outing; check OrcheStars' pages for times and tickets."
+        "desc": "A symphonic Christmas concert with a chamber orchestra and children's choir, four performances over the weekend. Check OrcheStars' pages for times and tickets."
       }
     },
     {
@@ -118,18 +156,18 @@
       "id": "2026-12-26-say-hi-2027",
       "start": "2026-12-26",
       "time": "",
-      "district": "TĐ",
-      "place": "Parc riverain de Saigon, quai Tôn Đức Thắng et rue Nguyễn Huệ / Saigon Riverside Park, Tôn Đức Thắng & Nguyễn Huệ",
+      "district": "*",
+      "place": "Parc riverain de Saigon (An Khánh), quai Tôn Đức Thắng et rue Nguyễn Huệ / Saigon Riverside Park (An Khánh), Tôn Đức Thắng & Nguyễn Huệ",
       "price": "",
       "cat": "show",
-      "source": "https://vietnamnet.vn/en/ho-chi-minh-city-approves-say-hi-2027-concert-along-saigon-river-2573959.html",
+      "source": "https://english.vov.vn/en/culture/hcm-city-to-stage-concert-along-saigon-river-to-ring-in-new-year-2027-post1347003.vov",
       "fr": {
         "title": "Concert « Say Hi 2027 » au bord de la rivière",
-        "desc": "Grand concert du Nouvel An sur trois sites le long de la rivière Saigon, avec 10 minutes de feu d'artifice vers 23h20. Approuvé « sur le principe » par la ville : programme et billets pas encore annoncés."
+        "desc": "Grand concert du Nouvel An sur trois sites le long de la rivière Saigon, avec 27 artistes issus des émissions « Say Hi » et un orchestre live, puis 10 minutes de feu d'artifice vers 23h20. Billets et accès pas encore annoncés."
       },
       "en": {
         "title": "\"Say Hi 2027\" riverside concert",
-        "desc": "Big New Year concert across three riverside spots, with a 10-minute fireworks show around 11:20 pm. Approved in principle by the city; line-up and tickets not yet announced."
+        "desc": "Big New Year concert across three riverside sites, with 27 artists from the \"Say Hi\" TV shows and a live band, followed by a 10-minute fireworks show around 11:20 pm. Tickets and access details not yet announced."
       }
     },
     {
@@ -162,11 +200,11 @@
       "source": "https://daibieunhandan.vn/tp-ho-chi-minh-chuoi-hoat-dong-dac-sac-chao-don-tet-duong-lich-nam-2027-10445999.html",
       "fr": {
         "title": "« Khơi sóng bình minh 2027 » à Vũng Tàu",
-        "desc": "Quatre jours de fête au bord de la mer pour le Nouvel An, du 31 décembre au 3 janvier, avec un feu d'artifice à minuit. Idéal pour fuir la foule du centre-ville : réservez l'hôtel ou le ferry tôt."
+        "desc": "Quatre jours de fête au bord de la mer pour le Nouvel An, du 31 décembre au 3 janvier : soirée artistique place de la tour Tam Thắng, 50 à 60 stands de cuisine au parc Thùy Vân et feu d'artifice à minuit. Une alternative au centre-ville ; réservez l'hôtel ou le bateau rapide tôt."
       },
       "en": {
         "title": "\"Khơi sóng bình minh 2027\" in Vũng Tàu",
-        "desc": "Four days of seaside New Year festivities, 31 December to 3 January, including midnight fireworks. A good way to escape the downtown crush; book your hotel or fast boat early."
+        "desc": "Four days of seaside New Year festivities, 31 December to 3 January: an arts night at Tam Thắng Tower Square, 50–60 food stalls in Thùy Vân Park and midnight fireworks. An alternative to the downtown crowds; book your hotel or fast boat early."
       }
     },
     {
